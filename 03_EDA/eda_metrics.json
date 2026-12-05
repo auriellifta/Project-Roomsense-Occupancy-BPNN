@@ -1,0 +1,345 @@
+{
+  "dataset_analyzed": "datatraining.txt",
+  "row_count": 8143,
+  "descriptive_overall": {
+    "Temperature": {
+      "count": 8143,
+      "mean": 20.619084,
+      "std": 1.016916,
+      "min": 19.0,
+      "q25": 19.7,
+      "median": 20.39,
+      "q75": 21.39,
+      "max": 23.18,
+      "skewness": 0.450868,
+      "kurtosis": -0.810242,
+      "iqr_outlier_check": {
+        "q1": 19.7,
+        "q3": 21.39,
+        "iqr": 1.69,
+        "lower_fence": 17.165,
+        "upper_fence": 23.925,
+        "below_lower_count": 0,
+        "above_upper_count": 0,
+        "total_iqr_outliers": 0,
+        "outlier_pct": 0.0
+      }
+    },
+    "Humidity": {
+      "count": 8143,
+      "mean": 25.731507,
+      "std": 5.531211,
+      "min": 16.745,
+      "q25": 20.2,
+      "median": 26.2225,
+      "q75": 30.533333,
+      "max": 39.1175,
+      "skewness": 0.272018,
+      "kurtosis": -0.93188,
+      "iqr_outlier_check": {
+        "q1": 20.2,
+        "q3": 30.533333,
+        "iqr": 10.333333,
+        "lower_fence": 4.7,
+        "upper_fence": 46.033333,
+        "below_lower_count": 0,
+        "above_upper_count": 0,
+        "total_iqr_outliers": 0,
+        "outlier_pct": 0.0
+      }
+    },
+    "Light": {
+      "count": 8143,
+      "mean": 119.519375,
+      "std": 194.755805,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 256.375,
+      "max": 1546.333333,
+      "skewness": 1.23744,
+      "kurtosis": 0.123152,
+      "iqr_outlier_check": {
+        "q1": 0.0,
+        "q3": 256.375,
+        "iqr": 256.375,
+        "lower_fence": -384.5625,
+        "upper_fence": 640.9375,
+        "below_lower_count": 0,
+        "above_upper_count": 15,
+        "total_iqr_outliers": 15,
+        "outlier_pct": 0.18
+      }
+    },
+    "CO2": {
+      "count": 8143,
+      "mean": 606.546243,
+      "std": 314.320877,
+      "min": 412.75,
+      "q25": 439.0,
+      "median": 453.5,
+      "q75": 638.833333,
+      "max": 2028.5,
+      "skewness": 2.38091,
+      "kurtosis": 5.775411,
+      "iqr_outlier_check": {
+        "q1": 439.0,
+        "q3": 638.833333,
+        "iqr": 199.833333,
+        "lower_fence": 139.25,
+        "upper_fence": 938.583333,
+        "below_lower_count": 0,
+        "above_upper_count": 1063,
+        "total_iqr_outliers": 1063,
+        "outlier_pct": 13.05
+      }
+    },
+    "HumidityRatio": {
+      "count": 8143,
+      "mean": 0.003863,
+      "std": 0.000852,
+      "min": 0.002674,
+      "q25": 0.003078,
+      "median": 0.003801,
+      "q75": 0.004352,
+      "max": 0.006476,
+      "skewness": 0.616681,
+      "kurtosis": 0.039355,
+      "iqr_outlier_check": {
+        "q1": 0.003078,
+        "q3": 0.004352,
+        "iqr": 0.001274,
+        "lower_fence": 0.001168,
+        "upper_fence": 0.006262,
+        "below_lower_count": 0,
+        "above_upper_count": 118,
+        "total_iqr_outliers": 118,
+        "outlier_pct": 1.45
+      }
+    }
+  },
+  "descriptive_by_occupancy": {
+    "0": {
+      "Temperature": {
+        "count": 6414,
+        "mean": 20.334931,
+        "std": 0.909973,
+        "min": 19.0,
+        "q25": 19.5,
+        "median": 20.2,
+        "q75": 20.89,
+        "max": 23.1
+      },
+      "Humidity": {
+        "count": 6414,
+        "mean": 25.349685,
+        "std": 5.294887,
+        "min": 16.745,
+        "q25": 19.5,
+        "median": 26.1875,
+        "q75": 30.0,
+        "max": 37.69
+      },
+      "Light": {
+        "count": 6414,
+        "mean": 27.776442,
+        "std": 89.598692,
+        "min": 0.0,
+        "q25": 0.0,
+        "median": 0.0,
+        "q75": 0.0,
+        "max": 1546.333333
+      },
+      "CO2": {
+        "count": 6414,
+        "mean": 490.320312,
+        "std": 152.919609,
+        "min": 412.75,
+        "q25": 437.0,
+        "median": 446.0,
+        "q75": 464.5,
+        "max": 1784.5
+      },
+      "HumidityRatio": {
+        "count": 6414,
+        "mean": 0.00373,
+        "std": 0.000753,
+        "min": 0.002674,
+        "q25": 0.003004,
+        "median": 0.003779,
+        "q75": 0.004274,
+        "max": 0.006218
+      }
+    },
+    "1": {
+      "Temperature": {
+        "count": 1729,
+        "mean": 21.673192,
+        "std": 0.622891,
+        "min": 19.5,
+        "q25": 21.29,
+        "median": 21.7675,
+        "q75": 22.1,
+        "max": 23.18
+      },
+      "Humidity": {
+        "count": 1729,
+        "mean": 27.147938,
+        "std": 6.128497,
+        "min": 18.6,
+        "q25": 21.236,
+        "median": 26.4425,
+        "q75": 32.975,
+        "max": 39.1175
+      },
+      "Light": {
+        "count": 1729,
+        "mean": 459.854347,
+        "std": 42.286862,
+        "min": 31.0,
+        "q25": 433.0,
+        "median": 454.0,
+        "q75": 477.75,
+        "max": 744.0
+      },
+      "CO2": {
+        "count": 1729,
+        "mean": 1037.704786,
+        "std": 377.603278,
+        "min": 439.0,
+        "q25": 796.0,
+        "median": 944.0,
+        "q75": 1131.25,
+        "max": 2028.5
+      },
+      "HumidityRatio": {
+        "count": 1729,
+        "mean": 0.004355,
+        "std": 0.001006,
+        "min": 0.002715,
+        "q25": 0.003419,
+        "median": 0.004347,
+        "q75": 0.005107,
+        "max": 0.006476
+      }
+    }
+  },
+  "light_threshold_insights": {
+    "light_eq_0_total": 5160,
+    "light_eq_0_pct": 63.37,
+    "light_eq_0_when_not_occupied": 5160,
+    "light_eq_0_when_occupied": 0,
+    "light_gt_0_when_not_occupied": 1254,
+    "light_gt_0_when_occupied": 1729
+  },
+  "correlation_pearson": {
+    "Temperature": {
+      "Temperature": 1.0,
+      "Humidity": -0.141759,
+      "Light": 0.649942,
+      "CO2": 0.559894,
+      "HumidityRatio": 0.151762,
+      "Occupancy": 0.53822
+    },
+    "Humidity": {
+      "Temperature": -0.141759,
+      "Humidity": 1.0,
+      "Light": 0.037828,
+      "CO2": 0.439023,
+      "HumidityRatio": 0.955198,
+      "Occupancy": 0.132964
+    },
+    "Light": {
+      "Temperature": 0.649942,
+      "Humidity": 0.037828,
+      "Light": 1.0,
+      "CO2": 0.664022,
+      "HumidityRatio": 0.23042,
+      "Occupancy": 0.907352
+    },
+    "CO2": {
+      "Temperature": 0.559894,
+      "Humidity": 0.439023,
+      "Light": 0.664022,
+      "CO2": 1.0,
+      "HumidityRatio": 0.626556,
+      "Occupancy": 0.712235
+    },
+    "HumidityRatio": {
+      "Temperature": 0.151762,
+      "Humidity": 0.955198,
+      "Light": 0.23042,
+      "CO2": 0.626556,
+      "HumidityRatio": 1.0,
+      "Occupancy": 0.300282
+    },
+    "Occupancy": {
+      "Temperature": 0.53822,
+      "Humidity": 0.132964,
+      "Light": 0.907352,
+      "CO2": 0.712235,
+      "HumidityRatio": 0.300282,
+      "Occupancy": 1.0
+    }
+  },
+  "correlation_spearman": {
+    "Temperature": {
+      "Temperature": 1.0,
+      "Humidity": -0.193389,
+      "Light": 0.565237,
+      "CO2": 0.636906,
+      "HumidityRatio": 0.104765,
+      "Occupancy": 0.53283
+    },
+    "Humidity": {
+      "Temperature": -0.193389,
+      "Humidity": 1.0,
+      "Light": 0.007065,
+      "CO2": 0.223519,
+      "HumidityRatio": 0.940327,
+      "Occupancy": 0.129235
+    },
+    "Light": {
+      "Temperature": 0.565237,
+      "Humidity": 0.007065,
+      "Light": 1.0,
+      "CO2": 0.473103,
+      "HumidityRatio": 0.169057,
+      "Occupancy": 0.804645
+    },
+    "CO2": {
+      "Temperature": 0.636906,
+      "Humidity": 0.223519,
+      "Light": 0.473103,
+      "CO2": 1.0,
+      "HumidityRatio": 0.378357,
+      "Occupancy": 0.656651
+    },
+    "HumidityRatio": {
+      "Temperature": 0.104765,
+      "Humidity": 0.940327,
+      "Light": 0.169057,
+      "CO2": 0.378357,
+      "HumidityRatio": 1.0,
+      "Occupancy": 0.255836
+    },
+    "Occupancy": {
+      "Temperature": 0.53283,
+      "Humidity": 0.129235,
+      "Light": 0.804645,
+      "CO2": 0.656651,
+      "HumidityRatio": 0.255836,
+      "Occupancy": 1.0
+    }
+  },
+  "generated_figures": [
+    "01_target_distribution.png",
+    "02_hist_temperature.png",
+    "03_hist_humidity.png",
+    "04_hist_light.png",
+    "05_hist_co2.png",
+    "06_correlation_heatmap.png",
+    "07_boxplots_by_occupancy.png",
+    "08_temporal_feature_relationship.png"
+  ]
+}
