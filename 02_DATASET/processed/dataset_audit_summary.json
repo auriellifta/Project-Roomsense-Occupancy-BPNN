@@ -1,0 +1,575 @@
+{
+  "uci_reported_observations": 20560,
+  "actual_total_observations": 20560,
+  "matches_uci_observation_count": true,
+  "aggregate_target_distribution": {
+    "0": {
+      "count": 15810,
+      "percentage": 76.8969
+    },
+    "1": {
+      "count": 4750,
+      "percentage": 23.1031
+    }
+  },
+  "files": [
+    {
+      "filename": "datatraining.txt",
+      "role": "Sumber data Training & Validation",
+      "raw_structure": {
+        "size_bytes": 596674,
+        "total_physical_lines": 8144,
+        "empty_lines": 0,
+        "header_raw": "\"date\",\"Temperature\",\"Humidity\",\"Light\",\"CO2\",\"HumidityRatio\",\"Occupancy\"",
+        "header_token_count": 7,
+        "first_data_raw": "\"1\",\"2015-02-04 17:51:00\",23.18,27.272,426,721.25,0.00479298817650529,1",
+        "first_data_token_count": 8,
+        "has_implicit_r_rowname_id": true
+      },
+      "row_count": 8143,
+      "explicit_column_count": 7,
+      "explicit_columns": [
+        "date",
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio",
+        "Occupancy"
+      ],
+      "columns_match_expected": true,
+      "dtypes": {
+        "date": "str",
+        "Temperature": "float64",
+        "Humidity": "float64",
+        "Light": "float64",
+        "CO2": "float64",
+        "HumidityRatio": "float64",
+        "Occupancy": "int64"
+      },
+      "id_index_info": {
+        "dtype": "int64",
+        "first_id": "1",
+        "last_id": "8143",
+        "min_id": 1,
+        "max_id": 8143,
+        "is_contiguous_from_first": true
+      },
+      "missing_values_na": {
+        "date": 0,
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "missing_index_na": 0,
+      "empty_string_counts": {
+        "date": 0,
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "empty_index_string_count": 0,
+      "non_numeric_counts": {
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "date_audit": {
+        "invalid_date_count": 0,
+        "start_date": "2015-02-04 17:51:00",
+        "end_date": "2015-02-10 09:33:00",
+        "duration": "5 days 15:42:00",
+        "is_monotonic_increasing": true,
+        "is_strictly_increasing": true,
+        "negative_time_jumps": 0,
+        "min_gap_seconds": 59.0,
+        "max_gap_seconds": 61.0,
+        "top_interval_seconds_counts": {
+          "60": 4884,
+          "59": 1629,
+          "61": 1629
+        }
+      },
+      "duplicates": {
+        "full_row_including_id": 0,
+        "full_row_date_features_target": 0,
+        "raw_date_string_duplicates": 0,
+        "parsed_timestamp_duplicates": 0,
+        "id_index_duplicates": 0,
+        "identical_sensor_and_target_rows_diff_time": 867
+      },
+      "target_audit": {
+        "unique_values": [
+          0,
+          1
+        ],
+        "is_valid_binary_0_1": true,
+        "distribution": {
+          "0": {
+            "count": 6414,
+            "percentage": 78.767
+          },
+          "1": {
+            "count": 1729,
+            "percentage": 21.233
+          }
+        }
+      },
+      "numeric_summary": {
+        "Temperature": {
+          "dtype": "float64",
+          "min": 19.0,
+          "q25": 19.7,
+          "median": 20.39,
+          "mean": 20.61908364034549,
+          "std": 1.0169164411058473,
+          "q75": 21.39,
+          "max": 23.18
+        },
+        "Humidity": {
+          "dtype": "float64",
+          "min": 16.745,
+          "q25": 20.2,
+          "median": 26.2225,
+          "mean": 25.731507286421873,
+          "std": 5.531210999582151,
+          "q75": 30.5333333333333,
+          "max": 39.1175
+        },
+        "Light": {
+          "dtype": "float64",
+          "min": 0.0,
+          "q25": 0.0,
+          "median": 0.0,
+          "mean": 119.5193745138974,
+          "std": 194.7558047986205,
+          "q75": 256.375,
+          "max": 1546.33333333333
+        },
+        "CO2": {
+          "dtype": "float64",
+          "min": 412.75,
+          "q25": 439.0,
+          "median": 453.5,
+          "mean": 606.5462431945639,
+          "std": 314.32087688106805,
+          "q75": 638.8333333333335,
+          "max": 2028.5
+        },
+        "HumidityRatio": {
+          "dtype": "float64",
+          "min": 0.00267412691390407,
+          "q25": 0.0030782843199802347,
+          "median": 0.00380076970861137,
+          "mean": 0.00386250667832036,
+          "std": 0.0008523312991431651,
+          "q75": 0.00435193029294343,
+          "max": 0.00647601323671025
+        },
+        "Occupancy": {
+          "dtype": "int64",
+          "min": 0.0,
+          "q25": 0.0,
+          "median": 0.0,
+          "mean": 0.2123296082524868,
+          "std": 0.40898201283831853,
+          "q75": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    {
+      "filename": "datatest.txt",
+      "role": "Test Set 1 (independen, dipertahankan terpisah)",
+      "raw_structure": {
+        "size_bytes": 200766,
+        "total_physical_lines": 2666,
+        "empty_lines": 0,
+        "header_raw": "\"date\",\"Temperature\",\"Humidity\",\"Light\",\"CO2\",\"HumidityRatio\",\"Occupancy\"",
+        "header_token_count": 7,
+        "first_data_raw": "\"140\",\"2015-02-02 14:19:00\",23.7,26.272,585.2,749.2,0.00476416302416414,1",
+        "first_data_token_count": 8,
+        "has_implicit_r_rowname_id": true
+      },
+      "row_count": 2665,
+      "explicit_column_count": 7,
+      "explicit_columns": [
+        "date",
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio",
+        "Occupancy"
+      ],
+      "columns_match_expected": true,
+      "dtypes": {
+        "date": "str",
+        "Temperature": "float64",
+        "Humidity": "float64",
+        "Light": "float64",
+        "CO2": "float64",
+        "HumidityRatio": "float64",
+        "Occupancy": "int64"
+      },
+      "id_index_info": {
+        "dtype": "int64",
+        "first_id": "140",
+        "last_id": "2804",
+        "min_id": 140,
+        "max_id": 2804,
+        "is_contiguous_from_first": true
+      },
+      "missing_values_na": {
+        "date": 0,
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "missing_index_na": 0,
+      "empty_string_counts": {
+        "date": 0,
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "empty_index_string_count": 0,
+      "non_numeric_counts": {
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "date_audit": {
+        "invalid_date_count": 0,
+        "start_date": "2015-02-02 14:19:00",
+        "end_date": "2015-02-04 10:43:00",
+        "duration": "1 days 20:24:00",
+        "is_monotonic_increasing": true,
+        "is_strictly_increasing": true,
+        "negative_time_jumps": 0,
+        "min_gap_seconds": 59.0,
+        "max_gap_seconds": 61.0,
+        "top_interval_seconds_counts": {
+          "60": 1596,
+          "59": 534,
+          "61": 534
+        }
+      },
+      "duplicates": {
+        "full_row_including_id": 0,
+        "full_row_date_features_target": 0,
+        "raw_date_string_duplicates": 0,
+        "parsed_timestamp_duplicates": 0,
+        "id_index_duplicates": 0,
+        "identical_sensor_and_target_rows_diff_time": 82
+      },
+      "target_audit": {
+        "unique_values": [
+          0,
+          1
+        ],
+        "is_valid_binary_0_1": true,
+        "distribution": {
+          "0": {
+            "count": 1693,
+            "percentage": 63.5272
+          },
+          "1": {
+            "count": 972,
+            "percentage": 36.4728
+          }
+        }
+      },
+      "numeric_summary": {
+        "Temperature": {
+          "dtype": "float64",
+          "min": 20.2,
+          "q25": 20.65,
+          "median": 20.89,
+          "mean": 21.433876288751897,
+          "std": 1.0280241758909994,
+          "q75": 22.3566666666667,
+          "max": 24.4083333333333
+        },
+        "Humidity": {
+          "dtype": "float64",
+          "min": 22.1,
+          "q25": 23.26,
+          "median": 25.0,
+          "mean": 25.353936799785583,
+          "std": 2.436842325144458,
+          "q75": 26.8566666666667,
+          "max": 31.4725
+        },
+        "Light": {
+          "dtype": "float64",
+          "min": 0.0,
+          "q25": 0.0,
+          "median": 0.0,
+          "mean": 193.2275556151166,
+          "std": 250.21090577180257,
+          "q75": 442.5,
+          "max": 1697.25
+        },
+        "CO2": {
+          "dtype": "float64",
+          "min": 427.5,
+          "q25": 466.0,
+          "median": 580.5,
+          "mean": 717.9064701152506,
+          "std": 292.68171839377595,
+          "q75": 956.333333333333,
+          "max": 1402.25
+        },
+        "HumidityRatio": {
+          "dtype": "float64",
+          "min": 0.00330331447223472,
+          "q25": 0.00352948159229704,
+          "median": 0.00381507006340074,
+          "mean": 0.004027010287333591,
+          "std": 0.0006105726883437671,
+          "q75": 0.00453153473985364,
+          "max": 0.00537775883971339
+        },
+        "Occupancy": {
+          "dtype": "int64",
+          "min": 0.0,
+          "q25": 0.0,
+          "median": 0.0,
+          "mean": 0.3647279549718574,
+          "std": 0.48144412849428286,
+          "q75": 1.0,
+          "max": 1.0
+        }
+      }
+    },
+    {
+      "filename": "datatest2.txt",
+      "role": "Test Set 2 (independen, dipertahankan terpisah)",
+      "raw_structure": {
+        "size_bytes": 699664,
+        "total_physical_lines": 9753,
+        "empty_lines": 0,
+        "header_raw": "\"date\",\"Temperature\",\"Humidity\",\"Light\",\"CO2\",\"HumidityRatio\",\"Occupancy\"",
+        "header_token_count": 7,
+        "first_data_raw": "\"1\",2015-02-11 14:48:00,21.76,31.1333333333333,437.333333333333,1029.66666666667,0.00502101089021385,1",
+        "first_data_token_count": 8,
+        "has_implicit_r_rowname_id": true
+      },
+      "row_count": 9752,
+      "explicit_column_count": 7,
+      "explicit_columns": [
+        "date",
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio",
+        "Occupancy"
+      ],
+      "columns_match_expected": true,
+      "dtypes": {
+        "date": "str",
+        "Temperature": "float64",
+        "Humidity": "float64",
+        "Light": "float64",
+        "CO2": "float64",
+        "HumidityRatio": "float64",
+        "Occupancy": "int64"
+      },
+      "id_index_info": {
+        "dtype": "int64",
+        "first_id": "1",
+        "last_id": "9752",
+        "min_id": 1,
+        "max_id": 9752,
+        "is_contiguous_from_first": true
+      },
+      "missing_values_na": {
+        "date": 0,
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "missing_index_na": 0,
+      "empty_string_counts": {
+        "date": 0,
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "empty_index_string_count": 0,
+      "non_numeric_counts": {
+        "Temperature": 0,
+        "Humidity": 0,
+        "Light": 0,
+        "CO2": 0,
+        "HumidityRatio": 0,
+        "Occupancy": 0
+      },
+      "date_audit": {
+        "invalid_date_count": 0,
+        "start_date": "2015-02-11 14:48:00",
+        "end_date": "2015-02-18 09:19:00",
+        "duration": "6 days 18:31:00",
+        "is_monotonic_increasing": true,
+        "is_strictly_increasing": true,
+        "negative_time_jumps": 0,
+        "min_gap_seconds": 59.0,
+        "max_gap_seconds": 61.0,
+        "top_interval_seconds_counts": {
+          "60": 5849,
+          "59": 1951,
+          "61": 1951
+        }
+      },
+      "duplicates": {
+        "full_row_including_id": 0,
+        "full_row_date_features_target": 0,
+        "raw_date_string_duplicates": 0,
+        "parsed_timestamp_duplicates": 0,
+        "id_index_duplicates": 0,
+        "identical_sensor_and_target_rows_diff_time": 488
+      },
+      "target_audit": {
+        "unique_values": [
+          0,
+          1
+        ],
+        "is_valid_binary_0_1": true,
+        "distribution": {
+          "0": {
+            "count": 7703,
+            "percentage": 78.9889
+          },
+          "1": {
+            "count": 2049,
+            "percentage": 21.0111
+          }
+        }
+      },
+      "numeric_summary": {
+        "Temperature": {
+          "dtype": "float64",
+          "min": 19.5,
+          "q25": 20.29,
+          "median": 20.79,
+          "mean": 21.001768440661746,
+          "std": 1.0206932150237176,
+          "q75": 21.5333333333333,
+          "max": 24.39
+        },
+        "Humidity": {
+          "dtype": "float64",
+          "min": 21.865,
+          "q25": 26.642083333333325,
+          "median": 30.2,
+          "mean": 29.891910206453375,
+          "std": 3.9528438069194904,
+          "q75": 32.7,
+          "max": 39.5
+        },
+        "Light": {
+          "dtype": "float64",
+          "min": 0.0,
+          "q25": 0.0,
+          "median": 0.0,
+          "mean": 123.06792965545529,
+          "std": 208.22127511718844,
+          "q75": 208.25,
+          "max": 1581.0
+        },
+        "CO2": {
+          "dtype": "float64",
+          "min": 484.666666666667,
+          "q25": 542.3124999999998,
+          "median": 639.0,
+          "mean": 753.2248316584632,
+          "std": 297.09611361144437,
+          "q75": 831.125,
+          "max": 2076.5
+        },
+        "HumidityRatio": {
+          "dtype": "float64",
+          "min": 0.00327476397660048,
+          "q25": 0.0041963071740118,
+          "median": 0.0045933097710052755,
+          "mean": 0.0045887780342922105,
+          "std": 0.0005309846105317307,
+          "q75": 0.00499796565695127,
+          "max": 0.00576860834754997
+        },
+        "Occupancy": {
+          "dtype": "int64",
+          "min": 0.0,
+          "q25": 0.0,
+          "median": 0.0,
+          "mean": 0.21011074651353567,
+          "std": 0.40740795394635027,
+          "q75": 0.0,
+          "max": 1.0
+        }
+      }
+    }
+  ],
+  "cross_file_checks": {
+    "pairwise_temporal_overlap": {
+      "datatraining.txt__vs__datatest.txt": {
+        "range_interval_overlap": false,
+        "exact_shared_timestamps": 0
+      },
+      "datatraining.txt__vs__datatest2.txt": {
+        "range_interval_overlap": false,
+        "exact_shared_timestamps": 0
+      },
+      "datatest.txt__vs__datatest2.txt": {
+        "range_interval_overlap": false,
+        "exact_shared_timestamps": 0
+      }
+    },
+    "chronological_80_20_preview_on_datatraining": {
+      "train_80pct_early": {
+        "rows": 6514,
+        "start_date": "2015-02-04 17:51:00",
+        "end_date": "2015-02-09 06:23:59",
+        "class_0_count": 5373,
+        "class_0_pct": 82.4839,
+        "class_1_count": 1141,
+        "class_1_pct": 17.5161
+      },
+      "val_20pct_late": {
+        "rows": 1629,
+        "start_date": "2015-02-09 06:24:59",
+        "end_date": "2015-02-10 09:33:00",
+        "class_0_count": 1041,
+        "class_0_pct": 63.9042,
+        "class_1_count": 588,
+        "class_1_pct": 36.0958
+      }
+    }
+  }
+}
