@@ -1,0 +1,31 @@
+{
+  "tested_at_utc": "2026-12-05T16:07:24.022707+00:00",
+  "overall_status": "PASS",
+  "artifact_and_pipeline_parity": {
+    "samples_tested": 100,
+    "max_probability_abs_diff": 9.7e-08,
+    "class_mismatches": 0,
+    "passed": true
+  },
+  "input_validation_and_domain_checks": {
+    "invalid_cases_tested": 8,
+    "invalid_cases_properly_rejected": 8,
+    "domain_warning_triggered_count": 3,
+    "passed": true
+  },
+  "headless_ui_tests": {
+    "entrypoint_app_py": "OK (0 exceptions)",
+    "pages_tested": {
+      "01_dashboard.py": "OK (0 exceptions)",
+      "02_classification.py": "OK (0 exceptions)",
+      "03_model_info.py": "OK (0 exceptions)",
+      "04_evaluation.py": "OK (0 exceptions)",
+      "05_about.py": "OK (0 exceptions)"
+    },
+    "interactive_classification_scenarios": {
+      "office_occupied_case": "PASS (Displayed Occupied / Kelas 1)",
+      "night_empty_case": "PASS (Displayed Not Occupied / Kelas 0)"
+    },
+    "passed": true
+  }
+}
