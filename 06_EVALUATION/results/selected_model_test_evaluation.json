@@ -1,0 +1,475 @@
+{
+  "selected_model": "Model 2 \u2014 BPNN (4 -> 16 -> 8 -> 1, lr=0.01)",
+  "selected_experiment_id": "experiment_02",
+  "threshold": 0.5,
+  "validation_metrics": {
+    "loss_bce": 0.108463,
+    "accuracy": 0.963781,
+    "precision": 0.998117,
+    "recall": 0.901361,
+    "f1_score": 0.947274,
+    "balanced_accuracy": 0.9502,
+    "roc_auc": 0.999054,
+    "confusion_matrix": {
+      "tn": 1040,
+      "fp": 1,
+      "fn": 58,
+      "tp": 530
+    },
+    "predicted_positive_count": 531
+  },
+  "datatest_metrics": {
+    "n_samples": 2665,
+    "loss_bce": 0.07841,
+    "accuracy": 0.978612,
+    "precision": 0.945472,
+    "recall": 0.998971,
+    "f1_score": 0.971486,
+    "balanced_accuracy": 0.982947,
+    "roc_auc": 0.992854,
+    "confusion_matrix": {
+      "tn": 1637,
+      "fp": 56,
+      "fn": 1,
+      "tp": 971
+    },
+    "total_errors": 57,
+    "error_rate_pct": 2.1388
+  },
+  "datatest2_metrics": {
+    "n_samples": 9752,
+    "loss_bce": 0.056494,
+    "accuracy": 0.984926,
+    "precision": 0.941914,
+    "recall": 0.989263,
+    "f1_score": 0.965008,
+    "balanced_accuracy": 0.986518,
+    "roc_auc": 0.996565,
+    "confusion_matrix": {
+      "tn": 7578,
+      "fp": 125,
+      "fn": 22,
+      "tp": 2027
+    },
+    "total_errors": 147,
+    "error_rate_pct": 1.5074
+  },
+  "combined_aggregate_supplementary": {
+    "n_samples": 12417,
+    "loss_bce": 0.061198,
+    "accuracy": 0.983571,
+    "precision": 0.943064,
+    "recall": 0.992387,
+    "f1_score": 0.967097,
+    "balanced_accuracy": 0.986562,
+    "roc_auc": 0.995902,
+    "confusion_matrix": {
+      "tn": 9215,
+      "fp": 181,
+      "fn": 23,
+      "tp": 2998
+    },
+    "total_errors": 204,
+    "error_rate_pct": 1.6429
+  },
+  "comparative_5feat_test_metrics": {
+    "datatest": {
+      "n_samples": 2665,
+      "loss_bce": 0.085331,
+      "accuracy": 0.970732,
+      "precision": 0.926527,
+      "recall": 0.998971,
+      "f1_score": 0.961386,
+      "balanced_accuracy": 0.976745,
+      "roc_auc": 0.992049,
+      "confusion_matrix": {
+        "tn": 1616,
+        "fp": 77,
+        "fn": 1,
+        "tp": 971
+      },
+      "total_errors": 78,
+      "error_rate_pct": 2.9268
+    },
+    "datatest2": {
+      "n_samples": 9752,
+      "loss_bce": 0.178419,
+      "accuracy": 0.920016,
+      "precision": 0.748726,
+      "recall": 0.932162,
+      "f1_score": 0.830435,
+      "balanced_accuracy": 0.924474,
+      "roc_auc": 0.977126,
+      "confusion_matrix": {
+        "tn": 7062,
+        "fp": 641,
+        "fn": 139,
+        "tp": 1910
+      },
+      "total_errors": 780,
+      "error_rate_pct": 7.9984
+    }
+  },
+  "error_analysis": {
+    "datatest": {
+      "dataset": "datatest.txt",
+      "total_rows": 2665,
+      "fp_count": 56,
+      "fn_count": 1,
+      "outcome_profiles": {
+        "TN": {
+          "count": 1637,
+          "prob_mean": 0.0025,
+          "prob_min": 0.0,
+          "prob_max": 0.3797,
+          "feature_means": {
+            "Temperature": 20.8475,
+            "Humidity": 24.1965,
+            "Light": 2.3214,
+            "CO2": 539.4326
+          },
+          "feature_medians": {
+            "Temperature": 20.7,
+            "Humidity": 24.15,
+            "Light": 0.0,
+            "CO2": 475.75
+          },
+          "light_eq_0_count": 1615,
+          "light_gt_0_count": 22
+        },
+        "FP": {
+          "count": 56,
+          "prob_mean": 0.9319,
+          "prob_min": 0.8071,
+          "prob_max": 0.9655,
+          "feature_means": {
+            "Temperature": 21.9577,
+            "Humidity": 25.1012,
+            "Light": 456.1407,
+            "CO2": 786.7594
+          },
+          "feature_medians": {
+            "Temperature": 22.4038,
+            "Humidity": 25.0833,
+            "Light": 422.15,
+            "CO2": 809.4
+          },
+          "light_eq_0_count": 0,
+          "light_gt_0_count": 56
+        },
+        "FN": {
+          "count": 1,
+          "prob_mean": 0.0411,
+          "prob_min": 0.0411,
+          "prob_max": 0.0411,
+          "feature_means": {
+            "Temperature": 20.29,
+            "Humidity": 22.79,
+            "Light": 217.2,
+            "CO2": 441.6
+          },
+          "feature_medians": {
+            "Temperature": 20.29,
+            "Humidity": 22.79,
+            "Light": 217.2,
+            "CO2": 441.6
+          },
+          "light_eq_0_count": 0,
+          "light_gt_0_count": 1
+        },
+        "TP": {
+          "count": 971,
+          "prob_mean": 0.9544,
+          "prob_min": 0.7415,
+          "prob_max": 0.9857,
+          "feature_means": {
+            "Temperature": 22.3934,
+            "Humidity": 27.3225,
+            "Light": 499.887,
+            "CO2": 1015.1076
+          },
+          "feature_medians": {
+            "Temperature": 22.68,
+            "Humidity": 27.14,
+            "Light": 461.0,
+            "CO2": 1038.5
+          },
+          "light_eq_0_count": 0,
+          "light_gt_0_count": 971
+        }
+      },
+      "sample_fp_rows": [
+        {
+          "date": "2015-02-02 17:34:00",
+          "Temperature": 22.6,
+          "Humidity": 25.0666666666667,
+          "Light": 428.333333333333,
+          "CO2": 849.333333333333,
+          "Occupancy": 0,
+          "pred_prob": 0.944079,
+          "pred_label": 1,
+          "outcome": "FP"
+        },
+        {
+          "date": "2015-02-02 17:35:00",
+          "Temperature": 22.6,
+          "Humidity": 25.2,
+          "Light": 422.5,
+          "CO2": 853.0,
+          "Occupancy": 0,
+          "pred_prob": 0.94404,
+          "pred_label": 1,
+          "outcome": "FP"
+        },
+        {
+          "date": "2015-02-02 17:36:00",
+          "Temperature": 22.6,
+          "Humidity": 25.2,
+          "Light": 423.666666666667,
+          "CO2": 853.0,
+          "Occupancy": 0,
+          "pred_prob": 0.94412,
+          "pred_label": 1,
+          "outcome": "FP"
+        },
+        {
+          "date": "2015-02-02 17:37:00",
+          "Temperature": 22.54,
+          "Humidity": 25.16,
+          "Light": 424.6,
+          "CO2": 852.0,
+          "Occupancy": 0,
+          "pred_prob": 0.944352,
+          "pred_label": 1,
+          "outcome": "FP"
+        },
+        {
+          "date": "2015-02-02 17:38:00",
+          "Temperature": 22.54,
+          "Humidity": 25.16,
+          "Light": 427.4,
+          "CO2": 853.6,
+          "Occupancy": 0,
+          "pred_prob": 0.944639,
+          "pred_label": 1,
+          "outcome": "FP"
+        }
+      ],
+      "sample_fn_rows": [
+        {
+          "date": "2015-02-03 07:36:00",
+          "Temperature": 20.29,
+          "Humidity": 22.79,
+          "Light": 217.2,
+          "CO2": 441.6,
+          "Occupancy": 1,
+          "pred_prob": 0.041067,
+          "pred_label": 0,
+          "outcome": "FN"
+        }
+      ]
+    },
+    "datatest2": {
+      "dataset": "datatest2.txt",
+      "total_rows": 9752,
+      "fp_count": 125,
+      "fn_count": 22,
+      "outcome_profiles": {
+        "TN": {
+          "count": 7578,
+          "prob_mean": 0.0139,
+          "prob_min": 0.0,
+          "prob_max": 0.496,
+          "feature_means": {
+            "Temperature": 20.6995,
+            "Humidity": 30.1183,
+            "Light": 18.7088,
+            "CO2": 713.0151
+          },
+          "feature_medians": {
+            "Temperature": 20.55,
+            "Humidity": 30.29,
+            "Light": 0.0,
+            "CO2": 584.5833
+          },
+          "light_eq_0_count": 5996,
+          "light_gt_0_count": 1582
+        },
+        "FP": {
+          "count": 125,
+          "prob_mean": 0.8253,
+          "prob_min": 0.5003,
+          "prob_max": 0.9679,
+          "feature_means": {
+            "Temperature": 22.4018,
+            "Humidity": 27.1945,
+            "Light": 397.8711,
+            "CO2": 717.952
+          },
+          "feature_medians": {
+            "Temperature": 22.3567,
+            "Humidity": 28.6,
+            "Light": 351.75,
+            "CO2": 638.0
+          },
+          "light_eq_0_count": 0,
+          "light_gt_0_count": 125
+        },
+        "FN": {
+          "count": 22,
+          "prob_mean": 0.3382,
+          "prob_min": 0.0,
+          "prob_max": 0.4989,
+          "feature_means": {
+            "Temperature": 21.9433,
+            "Humidity": 30.2823,
+            "Light": 337.4394,
+            "CO2": 621.9924
+          },
+          "feature_medians": {
+            "Temperature": 21.29,
+            "Humidity": 32.6038,
+            "Light": 419.0,
+            "CO2": 574.5
+          },
+          "light_eq_0_count": 1,
+          "light_gt_0_count": 21
+        },
+        "TP": {
+          "count": 2027,
+          "prob_mean": 0.9468,
+          "prob_min": 0.5004,
+          "prob_max": 0.9876,
+          "feature_means": {
+            "Temperature": 22.0353,
+            "Humidity": 29.2077,
+            "Light": 493.9446,
+            "CO2": 907.1497
+          },
+          "feature_medians": {
+            "Temperature": 21.89,
+            "Humidity": 29.0,
+            "Light": 449.0,
+            "CO2": 896.5
+          },
+          "light_eq_0_count": 0,
+          "light_gt_0_count": 2027
+        }
+      },
+      "sample_fp_rows": [
+        {
+          "date": "2015-02-11 15:23:59",
+          "Temperature": 21.89,
+          "Humidity": 31.55,
+          "Light": 436.5,
+          "CO2": 1047.0,
+          "Occupancy": 0,
+          "pred_prob": 0.962459,
+          "pred_label": 1,
+          "outcome": "FP"
+        },
+        {
+          "date": "2015-02-11 15:24:59",
+          "Temperature": 21.89,
+          "Humidity": 31.36,
+          "Light": 434.0,
+          "CO2": 1031.0,
+          "Occupancy": 0,
+          "pred_prob": 0.961546,
+          "pred_label": 1,
+          "outcome": "FP"
+        },
+        {
+          "date": "2015-02-11 15:26:00",
+          "Temperature": 21.89,
+          "Humidity": 31.125,
+          "Light": 432.75,
+          "CO2": 977.5,
+          "Occupancy": 0,
+          "pred_prob": 0.958941,
+          "pred_label": 1,
+          "outcome": "FP"
+        },
+        {
+          "date": "2015-02-12 08:32:59",
+          "Temperature": 20.6,
+          "Humidity": 21.865,
+          "Light": 454.0,
+          "CO2": 652.5,
+          "Occupancy": 0,
+          "pred_prob": 0.929116,
+          "pred_label": 1,
+          "outcome": "FP"
+        },
+        {
+          "date": "2015-02-12 08:34:00",
+          "Temperature": 20.6,
+          "Humidity": 22.2,
+          "Light": 442.75,
+          "CO2": 681.75,
+          "Occupancy": 0,
+          "pred_prob": 0.930956,
+          "pred_label": 1,
+          "outcome": "FP"
+        }
+      ],
+      "sample_fn_rows": [
+        {
+          "date": "2015-02-11 18:23:59",
+          "Temperature": 21.7,
+          "Humidity": 28.5,
+          "Light": 279.333333333333,
+          "CO2": 585.0,
+          "Occupancy": 1,
+          "pred_prob": 0.428146,
+          "pred_label": 0,
+          "outcome": "FN"
+        },
+        {
+          "date": "2015-02-12 10:38:00",
+          "Temperature": 23.675,
+          "Humidity": 22.745,
+          "Light": 289.0,
+          "CO2": 795.75,
+          "Occupancy": 1,
+          "pred_prob": 0.442235,
+          "pred_label": 0,
+          "outcome": "FN"
+        },
+        {
+          "date": "2015-02-12 12:55:59",
+          "Temperature": 24.39,
+          "Humidity": 23.3925,
+          "Light": 236.5,
+          "CO2": 852.5,
+          "Occupancy": 1,
+          "pred_prob": 0.016455,
+          "pred_label": 0,
+          "outcome": "FN"
+        },
+        {
+          "date": "2015-02-12 14:32:59",
+          "Temperature": 23.7,
+          "Humidity": 24.43,
+          "Light": 87.0,
+          "CO2": 599.666666666667,
+          "Occupancy": 1,
+          "pred_prob": 0.0,
+          "pred_label": 0,
+          "outcome": "FN"
+        },
+        {
+          "date": "2015-02-12 16:09:59",
+          "Temperature": 22.39,
+          "Humidity": 26.0,
+          "Light": 191.5,
+          "CO2": 534.5,
+          "Occupancy": 1,
+          "pred_prob": 0.001274,
+          "pred_label": 0,
+          "outcome": "FN"
+        }
+      ]
+    }
+  }
+}
