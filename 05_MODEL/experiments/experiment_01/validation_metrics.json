@@ -1,0 +1,60 @@
+{
+  "experiment_id": "experiment_01",
+  "display_name": "Model 1 \u2014 BPNN (4 -> 8 -> 1, lr=0.01)",
+  "feature_schema": "main_4_features",
+  "features": [
+    "Temperature",
+    "Humidity",
+    "Light",
+    "CO2"
+  ],
+  "n_features": 4,
+  "hidden_units": [
+    8
+  ],
+  "learning_rate": 0.01,
+  "batch_size": 16,
+  "max_epochs": 100,
+  "epochs_ran": 40,
+  "best_epoch": 25,
+  "stopped_early": true,
+  "early_stopping_patience": 15,
+  "training_time_seconds": 38.0798,
+  "total_parameters": 49,
+  "threshold": 0.5,
+  "random_seed": 42,
+  "train_metrics": {
+    "loss_bce": 0.030565,
+    "accuracy": 0.987719,
+    "precision": 0.940249,
+    "recall": 0.992989,
+    "f1_score": 0.965899,
+    "balanced_accuracy": 0.989794,
+    "roc_auc": 0.998347,
+    "confusion_matrix": {
+      "tn": 5301,
+      "fp": 72,
+      "fn": 8,
+      "tp": 1133
+    },
+    "predicted_positive_count": 1205
+  },
+  "val_metrics": {
+    "loss_bce": 0.088516,
+    "accuracy": 0.959484,
+    "precision": 0.998092,
+    "recall": 0.889456,
+    "f1_score": 0.940647,
+    "balanced_accuracy": 0.944248,
+    "roc_auc": 0.999206,
+    "confusion_matrix": {
+      "tn": 1040,
+      "fp": 1,
+      "fn": 65,
+      "tp": 523
+    },
+    "predicted_positive_count": 524
+  },
+  "generalization_gap_loss": 0.057951,
+  "generalization_gap_f1": 0.025252
+}

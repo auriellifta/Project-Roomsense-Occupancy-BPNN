@@ -1,0 +1,40 @@
+{
+  "experiment_id": "experiment_01",
+  "display_name": "Model 1 \u2014 BPNN (4 -> 8 -> 1, lr=0.01)",
+  "description": "1 hidden layer (8 neuron, ReLU), Adam lr=0.01, batch=16, max_epochs=100",
+  "feature_schema": "main_4_features",
+  "features": [
+    "Temperature",
+    "Humidity",
+    "Light",
+    "CO2"
+  ],
+  "hidden_units": [
+    8
+  ],
+  "hidden_activation": "relu",
+  "output_units": 1,
+  "output_activation": "sigmoid",
+  "optimizer_name": "Adam",
+  "learning_rate": 0.01,
+  "loss_name": "binary_crossentropy",
+  "batch_size": 16,
+  "max_epochs": 100,
+  "early_stopping_patience": 15,
+  "restore_best_weights": true,
+  "random_seed": 42,
+  "threshold": 0.5,
+  "n_input_features": 4,
+  "n_hidden_layers": 1,
+  "early_stopping_monitor": "val_loss",
+  "total_parameters": 49,
+  "library_versions": {
+    "python": "3.12.16",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}
