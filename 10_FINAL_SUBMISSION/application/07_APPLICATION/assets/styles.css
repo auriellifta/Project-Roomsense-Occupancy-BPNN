@@ -1,0 +1,226 @@
+/* ROOMSENSE — Occupancy Intelligence System
+   Custom Stylesheet: Formal, Minimal, Clean (Navy, White, Cyan Accent) */
+
+:root {
+    --rs-navy-900: #0F2744;
+    --rs-navy-800: #1B365D;
+    --rs-cyan-600: #00809D;
+    --rs-cyan-100: #E0F2FE;
+    --rs-bg: #F8FAFC;
+    --rs-surface: #FFFFFF;
+    --rs-border: #E2E8F0;
+    --rs-text-main: #0F172A;
+    --rs-text-muted: #475569;
+    --rs-occupied-bg: #ECFEFF;
+    --rs-occupied-border: #0891B2;
+    --rs-occupied-text: #0E7490;
+    --rs-empty-bg: #F1F5F9;
+    --rs-empty-border: #334155;
+    --rs-empty-text: #1E293B;
+}
+
+/* Main container spacing */
+.block-container {
+    padding-top: 1.8rem !important;
+    padding-bottom: 2.5rem !important;
+    max-width: 1180px !important;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: var(--rs-navy-900) !important;
+    border-right: 1px solid #1E3A5F !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #F1F5F9 !important;
+}
+
+[data-testid="stSidebarNav"] a {
+    border-radius: 6px !important;
+    margin: 2px 6px !important;
+    padding: 0.45rem 0.75rem !important;
+    font-weight: 500 !important;
+}
+
+[data-testid="stSidebarNav"] a[aria-current="page"] {
+    background-color: rgba(0, 128, 157, 0.32) !important;
+    border-left: 3px solid #38BDF8 !important;
+}
+
+.rs-sidebar-brand {
+    padding: 0.25rem 0.5rem 1rem 0.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    margin-bottom: 0.85rem;
+}
+
+.rs-sidebar-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #FFFFFF !important;
+    margin: 0;
+}
+
+.rs-sidebar-subtitle {
+    font-size: 0.78rem;
+    color: #CBD5E1 !important;
+    margin-top: 0.2rem;
+    line-height: 1.35;
+}
+
+/* Page header banner */
+.rs-page-header {
+    background-color: var(--rs-surface);
+    border: 1px solid var(--rs-border);
+    border-left: 4px solid var(--rs-navy-800);
+    border-radius: 6px;
+    padding: 1.15rem 1.4rem;
+    margin-bottom: 1.35rem;
+}
+
+.rs-page-kicker {
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--rs-cyan-600);
+    margin-bottom: 0.2rem;
+}
+
+.rs-page-title {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--rs-navy-900);
+    margin: 0 0 0.3rem 0;
+}
+
+.rs-page-desc {
+    font-size: 0.92rem;
+    color: var(--rs-text-muted);
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Structured metric cards */
+.rs-metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.9rem;
+    margin-bottom: 1.25rem;
+}
+
+.rs-metric-card {
+    background-color: var(--rs-surface);
+    border: 1px solid var(--rs-border);
+    border-top: 3px solid var(--rs-navy-800);
+    border-radius: 6px;
+    padding: 0.95rem 1.1rem;
+}
+
+.rs-metric-card.accent {
+    border-top-color: var(--rs-cyan-600);
+}
+
+.rs-metric-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--rs-text-muted);
+    margin-bottom: 0.3rem;
+}
+
+.rs-metric-value {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--rs-navy-900);
+    line-height: 1.2;
+}
+
+.rs-metric-sub {
+    font-size: 0.8rem;
+    color: var(--rs-text-muted);
+    margin-top: 0.28rem;
+}
+
+/* Section panels */
+.rs-section-title {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--rs-navy-900);
+    border-bottom: 1px solid var(--rs-border);
+    padding-bottom: 0.45rem;
+    margin-top: 1.1rem;
+    margin-bottom: 0.85rem;
+}
+
+.rs-note-box {
+    background-color: #F8FAFC;
+    border: 1px solid var(--rs-border);
+    border-left: 3px solid var(--rs-cyan-600);
+    border-radius: 5px;
+    padding: 0.8rem 1rem;
+    font-size: 0.87rem;
+    color: var(--rs-text-muted);
+    line-height: 1.5;
+    margin: 0.85rem 0;
+}
+
+/* Prediction result panel */
+.rs-result-box {
+    border-radius: 6px;
+    padding: 1.25rem 1.4rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.rs-result-box.occupied {
+    background-color: var(--rs-occupied-bg);
+    border: 1px solid var(--rs-occupied-border);
+    border-left: 5px solid var(--rs-occupied-border);
+}
+
+.rs-result-box.not-occupied {
+    background-color: var(--rs-empty-bg);
+    border: 1px solid var(--rs-empty-border);
+    border-left: 5px solid var(--rs-navy-800);
+}
+
+.rs-result-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--rs-text-muted);
+}
+
+.rs-result-status {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--rs-navy-900);
+    margin: 0.2rem 0 0.35rem 0;
+}
+
+.rs-result-prob {
+    font-size: 0.95rem;
+    color: var(--rs-text-main);
+    margin: 0;
+}
+
+/* Primary form button */
+.stButton > button[kind="primary"],
+div[data-testid="stFormSubmitButton"] > button {
+    background-color: var(--rs-navy-800) !important;
+    color: #FFFFFF !important;
+    border: 1px solid var(--rs-navy-900) !important;
+    border-radius: 5px !important;
+    font-weight: 600 !important;
+    padding: 0.5rem 1.2rem !important;
+}
+
+div[data-testid="stFormSubmitButton"] > button:hover,
+.stButton > button[kind="primary"]:hover {
+    background-color: var(--rs-cyan-600) !important;
+    border-color: var(--rs-cyan-600) !important;
+}

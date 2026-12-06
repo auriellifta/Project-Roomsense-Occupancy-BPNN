@@ -1,0 +1,3 @@
+File presentasi.pptx sedang disusun oleh anggota kelompok berdasarkan outline_presentasi.md.
+Setelah selesai, simpan ke 09_PRESENTATION/presentasi.pptx lalu jalankan ulang:
+  .venv/bin/python 10_FINAL_SUBMISSION/assemble_and_verify.py

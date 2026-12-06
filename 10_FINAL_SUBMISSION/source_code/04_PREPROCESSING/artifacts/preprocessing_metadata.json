@@ -1,0 +1,244 @@
+{
+  "project": "ROOMSENSE",
+  "stage": "CP-04 Preprocessing",
+  "generated_at_utc": "2026-12-05T15:32:01.056231+00:00",
+  "library_versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "raw_file_sha256": {
+    "datatraining.txt": "b2c4d0ce2b9e4e453c476f7125ef31aeec2d1f5c7f5572d0e80de3df6521ab56",
+    "datatest.txt": "1b92c7c1b2838963464fa891a610cf3c5db4becb7189189b29b330107a584c7f",
+    "datatest2.txt": "d026d1bd5aeccd4aff4f3b3710d48e40613bd5fc370db7e61bbdcaa50d985095"
+  },
+  "split_strategy": {
+    "method": "chronological_by_date_on_datatraining",
+    "train_ratio": 0.8,
+    "val_ratio": 0.2,
+    "split_index_on_datatraining": 6514,
+    "missing_value_imputation": "none_needed (0 missing values)",
+    "duplicate_removal": "none_needed (0 row/timestamp duplicates)",
+    "outlier_removal": "none (physical solar & respiratory signals preserved)",
+    "resampling": "none (original temporal class distribution preserved)"
+  },
+  "subsets": {
+    "train": {
+      "subset": "train (80% early datatraining)",
+      "rows": 6514,
+      "start_date": "2015-02-04 17:51:00",
+      "end_date": "2015-02-09 06:23:59",
+      "class_0_count": 5373,
+      "class_0_pct": 82.4839,
+      "class_1_count": 1141,
+      "class_1_pct": 17.5161
+    },
+    "validation": {
+      "subset": "validation (20% late datatraining)",
+      "rows": 1629,
+      "start_date": "2015-02-09 06:24:59",
+      "end_date": "2015-02-10 09:33:00",
+      "class_0_count": 1041,
+      "class_0_pct": 63.9042,
+      "class_1_count": 588,
+      "class_1_pct": 36.0958
+    },
+    "datatest": {
+      "subset": "datatest.txt (Test Set 1)",
+      "rows": 2665,
+      "start_date": "2015-02-02 14:19:00",
+      "end_date": "2015-02-04 10:43:00",
+      "class_0_count": 1693,
+      "class_0_pct": 63.5272,
+      "class_1_count": 972,
+      "class_1_pct": 36.4728
+    },
+    "datatest2": {
+      "subset": "datatest2.txt (Test Set 2)",
+      "rows": 9752,
+      "start_date": "2015-02-11 14:48:00",
+      "end_date": "2015-02-18 09:19:00",
+      "class_0_count": 7703,
+      "class_0_pct": 78.9889,
+      "class_1_count": 2049,
+      "class_1_pct": 21.0111
+    }
+  },
+  "schemas": {
+    "main_4_features": {
+      "schema_name": "main_4_features",
+      "feature_order": [
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2"
+      ],
+      "n_features": 4,
+      "scaler_file": "04_PREPROCESSING/artifacts/scaler_4feat.pkl",
+      "npz_file": "02_DATASET/processed/splits_4feat.npz",
+      "n_samples_seen_by_scaler": 6514,
+      "scaler_mean_train": {
+        "Temperature": 20.6030766,
+        "Humidity": 23.83286626,
+        "Light": 108.73627571,
+        "CO2": 535.57390876
+      },
+      "scaler_scale_std_ddof0_train": {
+        "Temperature": 1.0727508,
+        "Humidity": 4.24727668,
+        "Light": 187.80103371,
+        "CO2": 183.16248415
+      },
+      "post_transform_stats": {
+        "X_train_mean": {
+          "Temperature": 1e-08,
+          "Humidity": 0.0,
+          "Light": 1e-08,
+          "CO2": -0.0
+        },
+        "X_train_std_ddof0": {
+          "Temperature": 1.0,
+          "Humidity": 1.0,
+          "Light": 0.99999999,
+          "CO2": 1.0
+        },
+        "X_val_mean": {
+          "Temperature": 0.074589,
+          "Humidity": 2.234579,
+          "Light": 0.287018,
+          "CO2": 1.936939
+        },
+        "X_val_std_ddof0": {
+          "Temperature": 0.698705,
+          "Humidity": 0.695377,
+          "Light": 1.144784,
+          "CO2": 2.778345
+        },
+        "X_test1_mean": {
+          "Temperature": 0.774457,
+          "Humidity": 0.358128,
+          "Light": 0.449898,
+          "CO2": 0.995469
+        },
+        "X_test1_std_ddof0": {
+          "Temperature": 0.958127,
+          "Humidity": 0.573635,
+          "Light": 1.332069,
+          "CO2": 1.597635
+        },
+        "X_test2_mean": {
+          "Temperature": 0.371654,
+          "Humidity": 1.426572,
+          "Light": 0.076313,
+          "CO2": 1.188294
+        },
+        "X_test2_std_ddof0": {
+          "Temperature": 0.951424,
+          "Humidity": 0.93063,
+          "Light": 1.108677,
+          "CO2": 1.621953
+        }
+      }
+    },
+    "comparative_5_features": {
+      "schema_name": "comparative_5_features",
+      "feature_order": [
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2",
+        "HumidityRatio"
+      ],
+      "n_features": 5,
+      "scaler_file": "04_PREPROCESSING/artifacts/scaler_5feat.pkl",
+      "npz_file": "02_DATASET/processed/splits_5feat.npz",
+      "n_samples_seen_by_scaler": 6514,
+      "scaler_mean_train": {
+        "Temperature": 20.6030766,
+        "Humidity": 23.83286626,
+        "Light": 108.73627571,
+        "CO2": 535.57390876,
+        "HumidityRatio": 0.0035646
+      },
+      "scaler_scale_std_ddof0_train": {
+        "Temperature": 1.0727508,
+        "Humidity": 4.24727668,
+        "Light": 187.80103371,
+        "CO2": 183.16248415,
+        "HumidityRatio": 0.000596
+      },
+      "post_transform_stats": {
+        "X_train_mean": {
+          "Temperature": 1e-08,
+          "Humidity": 0.0,
+          "Light": 1e-08,
+          "CO2": -0.0,
+          "HumidityRatio": 0.0
+        },
+        "X_train_std_ddof0": {
+          "Temperature": 1.0,
+          "Humidity": 1.0,
+          "Light": 0.99999999,
+          "CO2": 1.0,
+          "HumidityRatio": 1.0
+        },
+        "X_val_mean": {
+          "Temperature": 0.074589,
+          "Humidity": 2.234579,
+          "Light": 0.287018,
+          "CO2": 1.936939,
+          "HumidityRatio": 2.498611
+        },
+        "X_val_std_ddof0": {
+          "Temperature": 0.698705,
+          "Humidity": 0.695377,
+          "Light": 1.144784,
+          "CO2": 2.778345,
+          "HumidityRatio": 1.108644
+        },
+        "X_test1_mean": {
+          "Temperature": 0.774457,
+          "Humidity": 0.358128,
+          "Light": 0.449898,
+          "CO2": 0.995469,
+          "HumidityRatio": 0.775858
+        },
+        "X_test1_std_ddof0": {
+          "Temperature": 0.958127,
+          "Humidity": 0.573635,
+          "Light": 1.332069,
+          "CO2": 1.597635,
+          "HumidityRatio": 1.024261
+        },
+        "X_test2_mean": {
+          "Temperature": 0.371654,
+          "Humidity": 1.426572,
+          "Light": 0.076313,
+          "CO2": 1.188294,
+          "HumidityRatio": 1.718423
+        },
+        "X_test2_std_ddof0": {
+          "Temperature": 0.951424,
+          "Humidity": 0.93063,
+          "Light": 1.108677,
+          "CO2": 1.621953,
+          "HumidityRatio": 0.89087
+        }
+      }
+    }
+  },
+  "anti_leakage_checks": {
+    "train_plus_val_equals_datatraining": true,
+    "chronological_train_strictly_before_val": true,
+    "zero_timestamp_overlap_train_val": true,
+    "zero_timestamp_overlap_with_datatest": true,
+    "zero_timestamp_overlap_with_datatest2": true,
+    "id_excluded_from_features": true,
+    "date_excluded_from_features": true,
+    "target_excluded_from_features": true,
+    "humidity_ratio_excluded_from_main_4": true,
+    "both_classes_present_in_all_splits": true
+  }
+}
