@@ -40,7 +40,7 @@ Pemeriksaan baris mentah menunjukkan bahwa ketiga file diekspor dari lingkungan 
    - `HumidityRatio`: `float64` (Fitur Eksperimen Tambahan — kg water-vapor/kg-air)
    - `Occupancy`: `int64` (Target biner `0` / `1`)
 
-> **Keputusan Pipeline:** Indeks bawaan (`id`) dan kolom `date` tetap dikecualikan dari matriks fitur model BPNN sesuai aturan anti-*data leakage* pada Master Guide Bagian 3.3.
+> **Keputusan Pipeline:** Indeks bawaan (`id`) dan kolom `date` tetap dikecualikan dari matriks fitur model BPNN sesuai aturan anti-*data leakage* pada rancangan penelitian.
 
 ---
 
@@ -117,7 +117,7 @@ Ketiga file berada pada urutan kronologis berikut (perhatikan bahwa `datatest.tx
 
 ### 5.2 Pratinjau Split Kronologis 80% Awal / 20% Akhir pada `datatraining.txt`
 
-Untuk memverifikasi apakah strategi pembagian kronologis (Master Guide Bagian 4.2) layak tanpa menyebabkan hilangnya salah satu kelas di Validation Set:
+Untuk memverifikasi apakah strategi pembagian kronologis pada rancangan penelitian layak tanpa menyebabkan hilangnya salah satu kelas di Validation Set:
 
 | Subset dari `datatraining.txt` | Rentang Waktu | Jumlah Baris | Kelas `0` (*Not Occupied*) | Kelas `1` (*Occupied*) |
 |---|---|---:|---|---|

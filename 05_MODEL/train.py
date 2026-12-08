@@ -512,7 +512,7 @@ def main() -> None:
         MODEL_ARTIFACTS_DIR / "scaler.pkl",
     )
 
-    # Simpan model_metadata.json sesuai Master Guide Bagian 14 (test_metrics diisi null hingga CP-06 selesai!)
+    # Simpan model_metadata.json (test_metrics diisi null hingga evaluasi final CP-06 selesai)
     training_timestamp = datetime.now(timezone.utc).isoformat()
     model_metadata = {
         "project": "ROOMSENSE",

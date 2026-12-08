@@ -164,9 +164,6 @@ Aplikasi terdiri atas **5 halaman terstruktur** dengan *custom CSS* formal minim
 ```text
 Project-Roomsense-Occupancy-BPNN/
 ├── README.md                                  # Dokumentasi utama proyek
-├── PROJECT_3_OCCUPANCY_BPNN_MASTER_GUIDE.md   # Spesifikasi induk, metodologi & checkpoint
-├── CHECKPOINTS.md                             # Status kelulusan CP-01 s.d. CP-09
-├── PROJECT_LOG.md                             # Log kronologis aktivitas & hasil aktual
 ├── requirements.txt                           # Daftar dependensi terkunci (Python 3.12)
 ├── .streamlit/config.toml                     # Konfigurasi tema visual Streamlit
 ├── 01_RESEARCH/                               # Research blueprint & referensi terverifikasi

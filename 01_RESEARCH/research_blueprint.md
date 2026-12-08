@@ -159,9 +159,9 @@ Seluruh model diimplementasikan secara konsisten menggunakan API `Sequential` Te
 
 ---
 
-## 9. Pemetaan Struktur Laporan Akademik (Selaras Ketentuan Dosen & Master Guide)
+## 9. Pemetaan Struktur Laporan Akademik
 
-Mengikuti struktur resmi pada dokumen tugas dosen (`TUGAS PROJECT 3 Revisi.pdf` Bagian 9) yang dipadukan dengan substansi Master Guide:
+Mengikuti struktur resmi laporan penelitian Data Sains BAB I–V:
 
 - **BAB I – PENDAHULUAN:** `1.1 Latar Belakang`, `1.2 Rumusan Masalah`, `1.3 Tujuan`, `1.4 Manfaat` *(disertai ruang lingkup dan batasan penelitian)*.
 - **BAB II – TINJAUAN PUSTAKA:** `2.1 Data Science`, `2.2 Machine Learning`, `2.3 Backpropagation Neural Network`, `2.4 Permasalahan/Domain yang Diteliti (Occupancy Detection)`, `2.5 Dataset`, `2.6 Fitur yang Digunakan (Beserta Referensi Ilmiah Tiap Fitur)`, `2.7 Penelitian Terdahulu`.

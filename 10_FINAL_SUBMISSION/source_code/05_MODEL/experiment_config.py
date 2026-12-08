@@ -1,6 +1,6 @@
 """
 Konfigurasi Eksperimen BPNN (CP-05) — Project 3 Data Sains (ROOMSENSE)
-Sesuai Rancangan Arsitektur Awal pada Master Guide Bagian 6.2, 6.3, dan 6.4.
+Rancangan arsitektur tiga konfigurasi utama BPNN (4 fitur) dan skenario komparatif 5 fitur.
 """
 
 from __future__ import annotations
