@@ -23,3 +23,8 @@ Thumbs.db
 *.tmp
 *.swp
 *~
+
+# Local class brief & duplicate raw extract (kept outside public repo)
+RINGKASAN PROJECT 3 DATA SAINS.docx
+TUGAS PROJECT 3 Revisi.pdf
+occupancy+detection/
