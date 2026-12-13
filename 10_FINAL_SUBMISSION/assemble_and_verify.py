@@ -109,8 +109,16 @@ def main() -> None:
     )
 
     # 4. report/
-    copy_file("08_REPORT/laporan_project.docx", "report/laporan_project.docx")
-    copy_file("08_REPORT/laporan_project.md", "report/laporan_project.md")
+    revised_docx = PROJECT_ROOT / "08_REPORT" / "LAPORAN PROJECT DATA SAINS REVISI.docx"
+    if revised_docx.exists():
+        copy_file("08_REPORT/LAPORAN PROJECT DATA SAINS REVISI.docx", "report/LAPORAN PROJECT DATA SAINS REVISI.docx")
+        for old_draft in ["laporan_project.docx", "laporan_project.md"]:
+            old_p = SUB_DIR / "report" / old_draft
+            if old_p.exists():
+                old_p.unlink()
+    else:
+        copy_file("08_REPORT/laporan_project.docx", "report/laporan_project.docx")
+        copy_file("08_REPORT/laporan_project.md", "report/laporan_project.md")
     copy_dir("08_REPORT/figures", "report/figures")
 
     # 5. presentation/
