@@ -173,8 +173,8 @@ Project-Roomsense-Occupancy-BPNN/
 ├── 05_MODEL/                                  # Konfigurasi, train.py, evaluate.py, & best_model.keras
 ├── 06_EVALUATION/                             # Laporan evaluasi, hasil CSV/JSON, & 4 grafik 300 DPI
 ├── 07_APPLICATION/                            # Aplikasi Streamlit ROOMSENSE & uji otomatis
-├── 08_REPORT/                                 # Laporan akademik BAB I–V (.docx, .md) & generator
-├── 09_PRESENTATION/                           # Outline 13 slide presentasi kelompok
+├── 08_REPORT/                                 # Laporan akademik BAB I–V (.docx, .pdf) & grafik
+├── 09_PRESENTATION/                           # Slide presentasi kelompok (.pptx)
 └── 10_FINAL_SUBMISSION/                       # Paket pengumpulan akhir terstruktur
 ```
 
