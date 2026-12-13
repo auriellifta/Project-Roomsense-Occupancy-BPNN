@@ -108,11 +108,13 @@ class AcademicReportBuilder:
         p_team.paragraph_format.space_before = Pt(36)
         p_team.paragraph_format.space_after = Pt(48)
         rm = p_team.add_run(
-            "Disusun oleh Kelompok:\n"
-            "[Nama Anggota 1 — NIM]\n"
-            "[Nama Anggota 2 — NIM]\n"
-            "[Nama Anggota 3 — NIM]\n"
-            "[Sesuaikan daftar nama & NIM anggota kelompok sebelum pengumpulan]"
+            "Disusun oleh Kelompok RoomSense Analytics:\n"
+            "1. Piky Al Piandi (2401020062)\n"
+            "2. Meyky Ajmariadi (2401020070)\n"
+            "3. Auriel Lifta Ekeriana G (2401020071)\n"
+            "4. Muhammad Fathir (2401020082)\n"
+            "5. Elsha Natalia Panjaitan (2401020096)\n"
+            "6. Neza Khairunnisa Rahmah (2401020097)"
         )
         rm.font.size = Pt(12)
 
@@ -120,10 +122,11 @@ class AcademicReportBuilder:
         p_inst.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p_inst.paragraph_format.space_before = Pt(48)
         ri = p_inst.add_run(
-            "PROGRAM STUDI / JURUSAN [ISI NAMA PROGRAM STUDI]\n"
-            "FAKULTAS [ISI NAMA FAKULTAS]\n"
-            "UNIVERSITAS [ISI NAMA UNIVERSITAS]\n"
-            "DESEMBER 2026"
+            "PROGRAM STUDI TEKNIK INFORMATIKA\n"
+            "JURUSAN TEKNIK ELEKTRO DAN INFORMATIKA\n"
+            "FAKULTAS TEKNIK DAN TEKNOLOGI KEMARITIMAN\n"
+            "UNIVERSITAS MARITIM RAJA ALI HAJI\n"
+            "2026"
         )
         ri.bold = True
         ri.font.size = Pt(12)
@@ -133,9 +136,7 @@ class AcademicReportBuilder:
         self.md_lines.extend(
             [
                 "# IMPLEMENTASI BACKPROPAGATION NEURAL NETWORK UNTUK KLASIFIKASI KETERISIAN RUANGAN BERDASARKAN PARAMETER LINGKUNGAN",
-                "## Laporan Tugas Project 3 — Mata Kuliah Data Sains (Sistem ROOMSENSE)",
-                "",
-                "> **Catatan Sampul:** Lengkapi nama lengkap, NIM anggota kelompok, program studi, fakultas, dan universitas pada halaman sampul `laporan_project.docx` sebelum pengumpulan akhir.",
+                "## Laporan Tugas Project 3 — Mata Kuliah Data Sains (Kelompok RoomSense Analytics)",
                 "",
                 "---",
                 "",

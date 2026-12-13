@@ -23,11 +23,3 @@ Thumbs.db
 *.tmp
 *.swp
 *~
-
-# Local class brief, internal planning/log files & duplicate raw extract (kept outside public repo)
-RINGKASAN PROJECT 3 DATA SAINS.docx
-TUGAS PROJECT 3 Revisi.pdf
-occupancy+detection/
-PROJECT_3_OCCUPANCY_BPNN_MASTER_GUIDE.md
-PROJECT_LOG.md
-CHECKPOINTS.md
