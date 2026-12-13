@@ -1,6 +1,6 @@
-# Ringkasan Preprocessing & Pembagian Data (CP-04)
+# Ringkasan Preprocessing & Pembagian Data
 
-> **Tanggal Eksekusi:** Sabtu, 5 Desember 2026 (mencakup target Hari ke-5 `CP-04 Preprocessing`)  
+> **Tanggal Eksekusi:** Sabtu, 5 Desember 2026  
 > **Skrip Reproduksi:** `04_PREPROCESSING/run_preprocessing.py`  
 > **Notebook Reproduksi:** `04_PREPROCESSING/preprocessing.ipynb`  
 > **Artefak Tersimpan:** `scaler_4feat.pkl`, `scaler_5feat.pkl`, `preprocessing_metadata.json`, `scaling_comparison_train.png` di `04_PREPROCESSING/artifacts/`, serta `splits_4feat.npz`, `splits_5feat.npz`, `train_unscaled.csv`, `val_unscaled.csv` di `02_DATASET/processed/`

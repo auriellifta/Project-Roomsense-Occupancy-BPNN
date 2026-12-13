@@ -1,5 +1,5 @@
 """
-Pengujian Otomatis Aplikasi ROOMSENSE (CP-07)
+Pengujian Otomatis Aplikasi ROOMSENSE
 Menguji:
 1. Kecocokan artefak model, scaler, urutan fitur, dan metadata.
 2. Konsistensi numerik 100% antara `predict_occupancy()` aplikasi dan prediksi batch pipeline model
@@ -206,7 +206,7 @@ def main() -> None:
     out_json = APP_DIR / "test_results.json"
     out_json.write_text(json.dumps(report, indent=2), encoding="utf-8")
 
-    print("=== PENGUJIAN OTOMATIS APLIKASI ROOMSENSE (CP-07) LULUS 100% ===")
+    print("=== PENGUJIAN OTOMATIS APLIKASI ROOMSENSE LULUS 100% ===")
     print(f"- Paritas prediksi vs pipeline ({parity_res['samples_tested']} sampel): max_diff={parity_res['max_probability_abs_diff']}, mismatches={parity_res['class_mismatches']}")
     print(f"- Penolakan input tidak valid: {validation_res['invalid_cases_properly_rejected']}/{validation_res['invalid_cases_tested']} kasus ditolak dengan benar")
     print(f"- Render headless 5 halaman + interaksi form klasifikasi: 0 exception")

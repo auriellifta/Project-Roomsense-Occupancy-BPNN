@@ -1,4 +1,4 @@
-# Dataset Audit Report (CP-02) — UCI Occupancy Detection (ID 357)
+# Dataset Audit Report — UCI Occupancy Detection (ID 357)
 
 > **Tanggal Eksekusi Audit:** Sabtu, 5 Desember 2026 (Hari ke-2)  
 > **Skrip Reproduksi:** `02_DATASET/audit_dataset.py`  
@@ -126,9 +126,9 @@ Untuk memverifikasi apakah strategi pembagian kronologis pada rancangan peneliti
 
 ---
 
-## 6. Temuan Penting & Keputusan Teknis untuk Tahap Berikutnya (`CP-03` & `CP-04`)
+## 6. Temuan Penting & Keputusan Teknis untuk Tahap Berikutnya (EDA & Preprocessing)
 
 1. **Tidak Diperlukan Imputasi maupun Penghapusan Duplikasi:** Ketiga file bersih sepenuhnya dari *missing value*, string kosong, kesalahan format numerik, maupun duplikasi baris/timestamp.
-2. **Ketidakseimbangan Kelas (*Class Imbalance*) Terkonfirmasi:** Kelas `0` mendominasi (~78,8% pada `datatraining.txt` dan `datatest2.txt` karena mencakup malam hari dan akhir pekan; ~63,5% pada `datatest.txt` yang hanya mencakup hari kerja Senin–Rabu). Oleh karena itu, pemilihan model terbaik pada tahap `CP-05`/`CP-06` **wajib memprioritaskan F1-score, Precision, Recall, dan Confusion Matrix**, bukan hanya Accuracy.
+2. **Ketidakseimbangan Kelas (*Class Imbalance*) Terkonfirmasi:** Kelas `0` mendominasi (~78,8% pada `datatraining.txt` dan `datatest2.txt` karena mencakup malam hari dan akhir pekan; ~63,5% pada `datatest.txt` yang hanya mencakup hari kerja Senin–Rabu). Oleh karena itu, pemilihan model terbaik pada tahap pemodelan dan evaluasi **wajib memprioritaskan F1-score, Precision, Recall, dan Confusion Matrix**, bukan hanya Accuracy.
 3. **Strategi Split Kronologis 80/20 Terbukti Layak:** Pembagian 80% awal (`6.514` baris; `1.141` kelas positif) dan 20% akhir (`1.629` baris; `588` kelas positif) menghasilkan proporsi kelas positif yang representatif pada kedua subset tanpa kebocoran informasi temporal.
-4. **Indikasi Pergeseran Distribusi Lingkungan Antar-Periode (*Covariate Shift*):** Nilai median `Humidity` (`30,20%`) dan `CO2` (`639,0 ppm`) pada `datatest2.txt` lebih tinggi dibanding `datatraining.txt` (`26,22%` dan `453,5 ppm`), serta nilai maksimum `Light` mencapai `1.546–1.697 Lux` (jauh di atas Q75 `208–442 Lux`). Pola distribusi dan *outlier* fisik ini akan divisualisasikan serta dianalisis secara mendalam pada tahap **EDA (`CP-03`)** tanpa menghapus *outlier* secara sembarangan.
+4. **Indikasi Pergeseran Distribusi Lingkungan Antar-Periode (*Covariate Shift*):** Nilai median `Humidity` (`30,20%`) dan `CO2` (`639,0 ppm`) pada `datatest2.txt` lebih tinggi dibanding `datatraining.txt` (`26,22%` dan `453,5 ppm`), serta nilai maksimum `Light` mencapai `1.546–1.697 Lux` (jauh di atas Q75 `208–442 Lux`). Pola distribusi dan *outlier* fisik ini akan divisualisasikan serta dianalisis secara mendalam pada tahap **EDA** tanpa menghapus *outlier* secara sembarangan.

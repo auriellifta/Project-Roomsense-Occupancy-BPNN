@@ -1,11 +1,11 @@
 """
-Pelatihan Eksperimen BPNN & Pemilihan Model Berbasis Validasi (CP-05)
+Pelatihan Eksperimen BPNN & Pemilihan Model Berbasis Validasi
 Project 3 Data Sains — ROOMSENSE
 
-Aturan Anti-Data-Leakage pada CP-05:
+Aturan Anti-Data-Leakage pada Pelatihan:
 - Skrip ini HANYA memuat `X_train`, `y_train`, `X_val`, dan `y_val` dari file `.npz` terproses.
 - `X_test1` (`datatest.txt`) dan `X_test2` (`datatest2.txt`) SAMA SEKALI TIDAK DIMUAT
-  atau dievaluasi pada skrip ini; evaluasi data uji dilakukan terpisah di `05_MODEL/evaluate.py` (CP-06).
+  atau dievaluasi pada skrip ini; evaluasi data uji dilakukan terpisah di `05_MODEL/evaluate.py`.
 - Pemilihan model utama terbaik dari Model 1, Model 2, dan Model 3 dilakukan murni berdasarkan
   kinerja Validation Set (prioritas utama: Validation F1-score, tie-breaker: Validation Loss terendah).
 - Setelah konfigurasi terbaik 4 fitur terpilih dari Validation Set, konfigurasi tersebut digunakan
@@ -280,7 +280,7 @@ def plot_all_validation_curves(results: list[dict], out_path: Path) -> None:
     fig.text(
         0.01,
         0.008,
-        "Sumber: Evaluasi Validation Set (20% akhir kronologis datatraining.txt, n = 1.629). Data Test belum disentuh pada tahap CP-05.",
+        "Sumber: Evaluasi Validation Set (20% akhir kronologis datatraining.txt, n = 1.629). Data Test belum disentuh pada tahap pelatihan.",
         fontsize=8.5,
         color="#475569",
         style="italic",
@@ -512,7 +512,7 @@ def main() -> None:
         MODEL_ARTIFACTS_DIR / "scaler.pkl",
     )
 
-    # Simpan model_metadata.json (test_metrics diisi null hingga evaluasi final CP-06 selesai)
+    # Simpan model_metadata.json (test_metrics diisi null hingga evaluasi final selesai)
     training_timestamp = datetime.now(timezone.utc).isoformat()
     model_metadata = {
         "project": "ROOMSENSE",

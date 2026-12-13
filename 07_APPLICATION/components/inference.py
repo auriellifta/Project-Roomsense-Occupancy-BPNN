@@ -1,5 +1,5 @@
 """
-Modul Inferensi & Validasi Artefak ROOMSENSE (CP-07)
+Modul Inferensi & Validasi Artefak ROOMSENSE
 Menjamin konsistensi 100% antara aplikasi Streamlit dan pipeline pelatihan BPNN:
 - Urutan fitur terkunci: ["Temperature", "Humidity", "Light", "CO2"]
 - Memverifikasi kesesuaian model_metadata.json, best_model.keras, dan scaler.pkl
@@ -41,7 +41,7 @@ PHYSICAL_LIMITS = {
     "CO2": (250.0, 10000.0, "ppm"),
 }
 
-# Rentang aktual pada datatraining.txt (dari hasil CP-02 / CP-03) untuk peringatan ekstrapolasi domain
+# Rentang aktual pada datatraining.txt (dari hasil audit & EDA) untuk peringatan ekstrapolasi domain
 TRAINING_DOMAIN_RANGES = {
     "Temperature": (19.00, 23.18, "°C"),
     "Humidity": (16.745, 39.1175, "%"),

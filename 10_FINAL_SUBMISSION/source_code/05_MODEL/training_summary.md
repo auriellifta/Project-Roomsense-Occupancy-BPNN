@@ -1,10 +1,10 @@
-# Ringkasan Pelatihan BPNN & Pemilihan Model Berbasis Validasi (CP-05)
+# Ringkasan Pelatihan BPNN & Pemilihan Model Berbasis Validasi
 
-> **Tanggal Eksekusi:** Sabtu, 5 Desember 2026 (mencakup target Hari ke-6 & Hari ke-7 `CP-05 BPNN`)  
+> **Tanggal Eksekusi:** Sabtu, 5 Desember 2026  
 > **Skrip Reproduksi:** `05_MODEL/experiment_config.py` dan `05_MODEL/train.py`  
 > **Tabel Hasil:** `05_MODEL/model_comparison.csv`  
 > **Artefak Model Terpilih:** `05_MODEL/artifacts/best_model.keras`, `05_MODEL/artifacts/scaler.pkl`, `05_MODEL/artifacts/model_metadata.json`  
-> **Status Data Uji (`datatest.txt` & `datatest2.txt`):** **Belum disentuh sama sekali (`test_metrics = null`)** — dijaga murni untuk evaluasi final pada `CP-06`.
+> **Status Data Uji (`datatest.txt` & `datatest2.txt`):** **Belum disentuh sama sekali (`test_metrics = null`)** — dijaga murni untuk evaluasi final pada tahap evaluasi final.
 
 ---
 
@@ -49,5 +49,5 @@ Menggunakan arsitektur pemenang validasi (**Model 2: `16 -> 8`, Adam `lr = 0.01`
 - `Val Recall` turun dari **`0,9014` menjadi `0,8537`** (`False Negative` bertambah dari `58` menjadi `86` baris).
 - `Val Loss` meningkat hampir tiga kali lipat dari **`0,1085` menjadi `0,3101`**.
 
-**Penjelasan Ilmiah Berbasis Bukti Tahap Sebelumnya (`CP-03` & `CP-04`):**  
-Pada tahap EDA (`CP-03`), `HumidityRatio` terbukti sangat kolinear dengan `Humidity` (`Pearson r = 0,955`). Pada tahap Preprocessing (`CP-04`), periode `Validation Set` memiliki pergeseran kelembapan alami (`Mean Z_val Humidity = +2,23` dan `Mean Z_val HumidityRatio = +2,50`). Memasukkan kedua variabel kelembapan yang redundan secara bersamaan menggandakan sensitivitas jaringan terhadap pergeseran kelembapan ruangan antar-hari (*covariate shift*), sehingga memperburuk generalisasi. Hasil ini selaras dengan temuan Candanedo dan Feldheim (2016) bahwa penggunaan seluruh fitur tidak otomatis menghasilkan akurasi terbaik. Perbandingan pada kedua data uji (`datatest.txt` & `datatest2.txt`) akan diverifikasi lebih lanjut pada tahap **`CP-06 Evaluasi`**.
+**Penjelasan Ilmiah Berbasis Bukti Tahap Sebelumnya (EDA & Preprocessing):**  
+Pada tahap EDA, `HumidityRatio` terbukti sangat kolinear dengan `Humidity` (`Pearson r = 0,955`). Pada tahap Preprocessing, periode `Validation Set` memiliki pergeseran kelembapan alami (`Mean Z_val Humidity = +2,23` dan `Mean Z_val HumidityRatio = +2,50`). Memasukkan kedua variabel kelembapan yang redundan secara bersamaan menggandakan sensitivitas jaringan terhadap pergeseran kelembapan ruangan antar-hari (*covariate shift*), sehingga memperburuk generalisasi. Hasil ini selaras dengan temuan Candanedo dan Feldheim (2016) bahwa penggunaan seluruh fitur tidak otomatis menghasilkan akurasi terbaik. Perbandingan pada kedua data uji (`datatest.txt` & `datatest2.txt`) akan diverifikasi lebih lanjut pada tahap **Evaluasi Final**.

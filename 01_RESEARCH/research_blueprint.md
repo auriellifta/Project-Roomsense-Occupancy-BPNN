@@ -1,8 +1,8 @@
 # Research Blueprint — Project 3 Data Sains
 
-> **Status Dokumen:** Disetujui untuk eksekusi tahap awal (`CP-01`)  
+> **Status Dokumen:** Disetujui untuk eksekusi tahap awal  
 > **Tanggal Penyusunan:** Jumat, 4 Desember 2026 (Hari ke-1)  
-> **Catatan Metodologis:** Seluruh angka hasil eksperimen belum diklaim pada dokumen ini dan wajib diisi berdasarkan output komputasi aktual pada tahap berikutnya (`CP-02` s.d. `CP-06`).
+> **Catatan Metodologis:** Seluruh angka hasil eksperimen belum diklaim pada dokumen ini dan wajib diisi berdasarkan output komputasi aktual pada tahap berikutnya.
 
 ---
 
@@ -53,7 +53,7 @@
   2. `datatest.txt` — Data uji independen pertama (dipertahankan terpisah).
   3. `datatest2.txt` — Data uji independen kedua (dipertahankan terpisah).
 - **Keterangan Metadata vs Kewajiban Audit:**  
-  Metadata resmi UCI mencantumkan total 20.560 observasi bertipe *multivariate time-series* dan menyatakan tidak terdapat *missing values*. Sesuai protokol ilmiah proyek, jumlah baris aktual per file, nama kolom fisik, tipe data, duplikasi, rentang waktu, dan distribusi kelas **tidak diasumsikan dari metadata**, melainkan wajib diverifikasi langsung menggunakan skrip Python pada tahap **CP-02 (Dataset Audit)**.
+  Metadata resmi UCI mencantumkan total 20.560 observasi bertipe *multivariate time-series* dan menyatakan tidak terdapat *missing values*. Sesuai protokol ilmiah proyek, jumlah baris aktual per file, nama kolom fisik, tipe data, duplikasi, rentang waktu, dan distribusi kelas **tidak diasumsikan dari metadata**, melainkan wajib diverifikasi langsung menggunakan skrip Python pada tahap **Dataset Audit**.
 
 ---
 
@@ -92,7 +92,7 @@ Sesuai ketentuan tugas mata kuliah Data Sains, setiap fitur input wajib disertai
    - `datatest.txt` dan `datatest2.txt` dipertahankan terpisah sepenuhnya sebagai dua **Test Set** independen dan tidak pernah disentuh untuk perhitungan statistik preprocessing maupun pemilihan hiperparameter.
 2. **Strategi Split Training–Validation (Kronologis):**  
    - Karena data berstruktur runtun waktu (*time-series*), `datatraining.txt` diurutkan berdasarkan `date` (setelah pemeriksaan integritas timestamp pada tahap audit/preprocessing), lalu dibagi secara **kronologis**: **80% periode waktu awal sebagai Training Set** dan **20% periode waktu akhir sebagai Validation Set**.  
-   - Pembagian acak (*random split*) dihindari pada rancangan awal agar observasi pada menit yang berdekatan tidak bocor antar-subset. Jika audit struktur pada CP-02/CP-04 menemukan anomali distribusi ekstrem pada 20% akhir, temuan wajib dilaporkan dan didiskusikan terlebih dahulu sebelum mengubah strategi.
+   - Pembagian acak (*random split*) dihindari pada rancangan awal agar observasi pada menit yang berdekatan tidak bocor antar-subset. Jika audit struktur pada tahap audit/preprocessing menemukan anomali distribusi ekstrem pada 20% akhir, temuan wajib dilaporkan dan didiskusikan terlebih dahulu sebelum mengubah strategi.
 3. **Standardisasi Fitur (`StandardScaler`):**  
    - Seluruh fitur input numerik distandardisasi menggunakan rumus:
      $$z = \frac{x - \mu_{\text{train}}}{\sigma_{\text{train}}}$$
@@ -176,17 +176,17 @@ Mengikuti struktur resmi laporan penelitian Data Sains BAB I–V:
 
 | Hari ke- | Tanggal | Hari | Fokus Kerja | Target Output / Checkpoint |
 |---:|---|---|---|---|
-| 1 | 4 Des 2026 | Jumat | Finalisasi blueprint, sumber, environment | Blueprint, struktur proyek, dan `.venv` siap (`CP-01`) |
-| 2 | 5 Des 2026 | Sabtu | Salin/verifikasi dataset dan audit | Skrip audit & `02_DATASET/dataset_audit.md` (`CP-02`) |
+| 1 | 4 Des 2026 | Jumat | Finalisasi blueprint, sumber, environment | Blueprint, struktur proyek, dan `.venv` siap |
+| 2 | 5 Des 2026 | Sabtu | Salin/verifikasi dataset dan audit | Skrip audit & `02_DATASET/dataset_audit.md` |
 | 3 | 6 Des 2026 | Minggu | Data understanding dan statistik | Ringkasan statistik deskriptif & analisis awal data |
-| 4 | 7 Des 2026 | Senin | EDA dan visualisasi | `03_EDA/eda.ipynb` & seluruh grafik EDA (`CP-03`) |
-| 5 | 8 Des 2026 | Selasa | Preprocessing dan split | Pipeline & artefak preprocessing tervalidasi (`CP-04`) |
+| 4 | 7 Des 2026 | Senin | EDA dan visualisasi | `03_EDA/eda.ipynb` & seluruh grafik EDA |
+| 5 | 8 Des 2026 | Selasa | Preprocessing dan split | Pipeline & artefak preprocessing tervalidasi |
 | 6 | 9 Des 2026 | Rabu | Training Model 1 dan Model 2 | Artefak, kurva history, & metrik validasi Model 1–2 |
-| 7 | 10 Des 2026 | Kamis | Training Model 3 dan fitur tambahan | Hasil Model 3 & skenario 5 fitur (`CP-05`) |
-| 8 | 11 Des 2026 | Jumat | Evaluasi dan pemilihan model | Evaluasi final `datatest` & `datatest2` (`CP-06`) |
+| 7 | 10 Des 2026 | Kamis | Training Model 3 dan fitur tambahan | Hasil Model 3 & skenario 5 fitur |
+| 8 | 11 Des 2026 | Jumat | Evaluasi dan pemilihan model | Evaluasi final `datatest` & `datatest2` |
 | 9 | 12 Des 2026 | Sabtu | Desain aplikasi Streamlit | Kerangka 5 halaman UI & custom CSS ROOMSENSE |
-| 10 | 13 Des 2026 | Minggu | Integrasi model dan uji aplikasi | Aplikasi terintegrasi & lulus uji konsistensi (`CP-07`) |
+| 10 | 13 Des 2026 | Minggu | Integrasi model dan uji aplikasi | Aplikasi terintegrasi & lulus uji konsistensi |
 | 11 | 14 Des 2026 | Senin | Penulisan BAB I–III | Draf lengkap Pendahuluan, Pustaka, & Metodologi |
-| 12 | 15 Des 2026 | Selasa | Penulisan BAB IV–V | Draf lengkap Hasil, Pembahasan, & Kesimpulan (`CP-08`) |
+| 12 | 15 Des 2026 | Selasa | Penulisan BAB IV–V | Draf lengkap Hasil, Pembahasan, & Kesimpulan |
 | 13 | 16 Des 2026 | Rabu | Revisi, referensi, screenshot, slide | Kandidat laporan final & slide `presentasi.pptx` |
-| 14 | 17 Des 2026 | Kamis | Final testing dan pengumpulan | Paket lengkap `10_FINAL_SUBMISSION/` (`CP-09`) |
+| 14 | 17 Des 2026 | Kamis | Final testing dan pengumpulan | Paket lengkap `10_FINAL_SUBMISSION/` |

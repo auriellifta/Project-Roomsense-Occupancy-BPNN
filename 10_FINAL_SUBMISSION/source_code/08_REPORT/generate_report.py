@@ -1,5 +1,5 @@
 """
-Generator Laporan Akademik Lengkap BAB I–V (CP-08) — Project 3 Data Sains (ROOMSENSE)
+Generator Laporan Akademik Lengkap BAB I–V — Project 3 Data Sains (ROOMSENSE)
 Menghasilkan:
 1. `08_REPORT/laporan_project.docx` (dokumen Microsoft Word terformat akademik: Times New Roman 12pt,
    spasi 1,5, tabel bernomor & bergaya rapi, seluruh grafik 300 DPI tersemat, dan Daftar Pustaka APA 7).
@@ -1108,7 +1108,7 @@ def main() -> None:
     b.doc.save(docx_out)
     md_out.write_text("\n".join(b.md_lines), encoding="utf-8")
 
-    print("=== LAPORAN AKADEMIK BAB I-V (CP-08) BERHASIL DIBUAT ===")
+    print("=== LAPORAN AKADEMIK BAB I-V BERHASIL DIBUAT ===")
     print(f"- File Word (.docx) : {docx_out} ({docx_out.stat().st_size:,} bytes)")
     print(f"- File Markdown     : {md_out} ({md_out.stat().st_size:,} bytes)")
 

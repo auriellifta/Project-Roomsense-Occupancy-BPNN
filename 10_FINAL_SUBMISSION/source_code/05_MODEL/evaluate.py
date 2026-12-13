@@ -1,9 +1,9 @@
 """
-Evaluasi Final Model BPNN pada datatest.txt dan datatest2.txt Secara Terpisah (CP-06)
+Evaluasi Final Model BPNN pada datatest.txt dan datatest2.txt Secara Terpisah
 Project 3 Data Sains — ROOMSENSE
 
-Aturan Metodologis CP-06:
-1. Model utama telah dikunci dari hasil Validation Set pada CP-05 (`best_model.keras` = Model 2).
+Aturan Metodologis Evaluasi Final:
+1. Model utama telah dikunci dari hasil Validation Set pada tahap pelatihan (`best_model.keras` = Model 2).
    TIDAK ADA tuning ulang hiperparameter, arsitektur, maupun threshold menggunakan data test.
 2. Evaluasi pada `datatest.txt` (n = 2.665) dan `datatest2.txt` (n = 9.752) dihitung dan
    dilaporkan SECARA TERPISAH (agregasi gabungan hanya disajikan sebagai informasi tambahan
@@ -536,7 +536,7 @@ def main() -> None:
         out_path=EVAL_FIG_DIR / "04_error_analysis_probability_distribution.png",
     )
 
-    # 7. Perbarui test_metrics di model_metadata.json (sebelumnya null pada CP-05)
+    # 7. Perbarui test_metrics di model_metadata.json (sebelumnya null pada tahap pelatihan)
     metadata["test_metrics"] = {
         "datatest": metrics_test1_best,
         "datatest2": metrics_test2_best,
@@ -564,7 +564,7 @@ def main() -> None:
         json.dumps(eval_summary_payload, indent=2), encoding="utf-8"
     )
 
-    print("=== EVALUASI FINAL MODEL TERPILIH (CP-06) SELESAI ===")
+    print("=== EVALUASI FINAL MODEL TERPILIH SELESAI ===")
     for label, m in [
         ("datatest.txt  (n=2.665)", metrics_test1_best),
         ("datatest2.txt (n=9.752)", metrics_test2_best),

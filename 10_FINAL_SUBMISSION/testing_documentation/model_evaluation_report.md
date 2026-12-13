@@ -1,6 +1,6 @@
-# Laporan Evaluasi Final Model BPNN (CP-06)
+# Laporan Evaluasi Final Model BPNN
 
-> **Tanggal Eksekusi:** Sabtu, 5 Desember 2026 (mencakup target Hari ke-8 `CP-06 Evaluation`)  
+> **Tanggal Eksekusi:** Sabtu, 5 Desember 2026  
 > **Skrip Reproduksi:** `05_MODEL/evaluate.py`  
 > **Artefak Model yang Diuji:** `05_MODEL/artifacts/best_model.keras` (**Model 2: `4 -> 16 -> 8 -> 1`, ReLU/Sigmoid, Adam `lr = 0.01`, `threshold = 0,50`**) dan `05_MODEL/artifacts/scaler.pkl`  
 > **Data Hasil Terstruktur:** `06_EVALUATION/results/selected_model_test_evaluation.json`, `06_EVALUATION/results/all_models_val_and_test_comparison.csv`, `misclassified_datatest.csv`, `misclassified_datatest2.csv`
@@ -9,7 +9,7 @@
 
 ## 1. Kepatuhan Protokol Evaluasi Bebas Data Leakage
 
-1. **Pemilihan Model Murni dari Validasi:** Model utama (**Model 2 — `experiment_02`**) telah dikunci pada tahap `CP-05` berdasarkan skor `Validation F1-score` tertinggi (`0,9473`).
+1. **Pemilihan Model Murni dari Validasi:** Model utama (**Model 2 — `experiment_02`**) telah dikunci pada tahap pelatihan berdasarkan skor `Validation F1-score` tertinggi (`0,9473`).
 2. **Tanpa Tuning pada Test Set:** Tidak dilakukan perubahan bobot, hiperparameter, pilihan arsitektur, maupun nilai *threshold* (`0,50`) setelah melihat hasil `datatest.txt` dan `datatest2.txt`.
 3. **Konsistensi Pipeline Inferensi:** Skrip `05_MODEL/evaluate.py` memverifikasi bahwa transformasi langsung file mentah menggunakan `05_MODEL/artifacts/scaler.pkl` identik presisi *floating-point* (`atol = 1e-6`) terhadap array `splits_4feat.npz`.
 4. **Pelaporan Terpisah Dua File Uji:** Hasil pada `datatest.txt` (`n = 2.665`) dan `datatest2.txt` (`n = 9.752`) dilaporkan secara terpisah sebagai acuan utama evaluasi.

@@ -1,5 +1,5 @@
 """
-Preprocessing & Chronological Split Pipeline (CP-04) — Project 3 Data Sains (ROOMSENSE)
+Preprocessing & Chronological Split Pipeline — Project 3 Data Sains (ROOMSENSE)
 
 Aturan Ketat Anti-Data-Leakage:
 1. `datatraining.txt` diurutkan secara kronologis berdasarkan `date`, lalu dibagi 80% awal
@@ -370,7 +370,7 @@ def main() -> None:
 
     metadata = {
         "project": "ROOMSENSE",
-        "stage": "CP-04 Preprocessing",
+        "stage": "Data Preprocessing & Chronological Split",
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "library_versions": {
             "python": "3.12.16",
@@ -409,7 +409,7 @@ def main() -> None:
     meta_path = ARTIFACTS_DIR / "preprocessing_metadata.json"
     meta_path.write_text(json.dumps(metadata, indent=2), encoding="utf-8")
 
-    print("=== PIPELINE PREPROCESSING (CP-04) BERHASIL ===")
+    print("=== PIPELINE PREPROCESSING BERHASIL ===")
     for k, sub in metadata["subsets"].items():
         print(
             f"- {k:10s}: {sub['rows']:5d} baris | {sub['start_date']} -> {sub['end_date']} | "

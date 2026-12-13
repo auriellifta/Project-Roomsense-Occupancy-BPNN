@@ -1,4 +1,4 @@
-# Dokumentasi Pengujian Aplikasi ROOMSENSE (CP-07)
+# Dokumentasi Pengujian Aplikasi ROOMSENSE
 
 > **Tanggal Pengujian:** Sabtu, 5 Desember 2026  
 > **Skrip Uji Otomatis:** `07_APPLICATION/test_application.py`  

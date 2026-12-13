@@ -1,6 +1,6 @@
-# Ringkasan Data Understanding & Exploratory Data Analysis (CP-03)
+# Ringkasan Data Understanding & Exploratory Data Analysis
 
-> **Tanggal Eksekusi:** Sabtu, 5 Desember 2026 (mencakup target Hari ke-3 Data Understanding & Hari ke-4 `CP-03 EDA`)  
+> **Tanggal Eksekusi:** Sabtu, 5 Desember 2026  
 > **Sumber Data Analisis:** `02_DATASET/raw/datatraining.txt` (`n = 8.143` observasi)  
 > **Artefak Pendukung:** `03_EDA/eda.ipynb`, `03_EDA/run_eda_analysis.py`, `03_EDA/eda_metrics.json`, dan 8 grafik 300 DPI di `03_EDA/figures/`
 
@@ -72,4 +72,4 @@ Seluruh eksplorasi fitur, statistik deskriptif per kelas, analisis kuartil/*outl
    - Profil runtun waktu (`08_temporal_feature_relationship.png`) mengungkap fenomena kunci pada **Sabtu siang, 7 Februari 2015** (akhir pekan, ruangan kosong `Occupancy = 0`): paparan sinar matahari langsung melalui jendela menyebabkan `Light` melonjak hingga **`1.546,33 Lux`** dan `Temperature` naik ke **`23,10 °C`**, **tetapi `CO2` tetap datar di ~`450 ppm`** karena tidak ada aktivitas pernapasan manusia di dalam ruangan.  
    - Fenomena ini memberikan dua kesimpulan krusial bagi pemodelan BPNN:
      1. **Sinergi Multi-Sensor Non-Linear:** Kombinasi `Light`, `Temperature`, `Humidity`, dan `CO2` sangat penting agar jaringan saraf dapat membedakan antara *"ruangan terang & hangat karena sinar matahari akhir pekan (kosong, $\text{CO}_2$ rendah)"* dan *"ruangan terang & hangat karena dihuni pekerja ($\text{CO}_2$ meningkat)"*, serta menangani fase peluruhan $\text{CO}_2$ sore hari ketika lampu sudah dimatikan (`Light = 0`).
-     2. **Keputusan Penanganan Outlier:** Seluruh nilai di luar pagar $1{,}5 \times \text{IQR}$ pada `Light` (`15` baris) dan `CO2` (`1.063` baris) merupakan fenomena fisik nyata (cahaya matahari siang hari dan akumulasi respirasi penghuni jam kerja), **bukan kesalahan sensor**. Oleh sebab itu, **tidak ada baris outlier yang dihapus** pada tahap preprocessing (`CP-04`); perbedaan skala satuan antar-fitur (`0–2.028,5 ppm` vs `19–23,18 °C`) akan ditangani melalui standardisasi `StandardScaler` yang di-*fit* khusus pada data *training*.
+     2. **Keputusan Penanganan Outlier:** Seluruh nilai di luar pagar $1{,}5 \times \text{IQR}$ pada `Light` (`15` baris) dan `CO2` (`1.063` baris) merupakan fenomena fisik nyata (cahaya matahari siang hari dan akumulasi respirasi penghuni jam kerja), **bukan kesalahan sensor**. Oleh sebab itu, **tidak ada baris outlier yang dihapus** pada tahap preprocessing; perbedaan skala satuan antar-fitur (`0–2.028,5 ppm` vs `19–23,18 °C`) akan ditangani melalui standardisasi `StandardScaler` yang di-*fit* khusus pada data *training*.

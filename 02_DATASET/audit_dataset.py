@@ -1,5 +1,5 @@
 """
-Dataset Audit Script (CP-02) — Project 3 Data Sains (ROOMSENSE)
+Dataset Audit Script — Project 3 Data Sains (ROOMSENSE)
 Memeriksa secara menyeluruh ketiga file mentah UCI Occupancy Detection (ID 357)
 di dalam 02_DATASET/raw/ tanpa mengubah file asli sedikit pun.
 """
@@ -319,7 +319,7 @@ def main() -> None:
     out_json = PROJECT_ROOT / "02_DATASET" / "processed" / "dataset_audit_summary.json"
     out_json.write_text(json.dumps(summary, indent=2), encoding="utf-8")
 
-    print("=== RINGKASAN AUDIT DATASET (CP-02) ===")
+    print("=== RINGKASAN AUDIT DATASET ===")
     print(f"Total baris seluruh 3 file : {total_rows_all} (UCI metadata: 20560)")
     for r in file_reports:
         d0 = r["target_audit"]["distribution"]["0"]

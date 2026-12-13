@@ -1,5 +1,5 @@
 """
-EDA & Data Understanding Computation Script (CP-03) — Project 3 Data Sains (ROOMSENSE)
+EDA & Data Understanding Computation Script — Project 3 Data Sains (ROOMSENSE)
 Menghitung statistik deskriptif, pemeriksaan outlier IQR, matriks korelasi, statistik per kelas,
 dan menghasilkan 8 visualisasi analitis beresolusi tinggi (300 DPI) di 03_EDA/figures/.
 

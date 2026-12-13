@@ -202,22 +202,22 @@ streamlit run 07_APPLICATION/app.py
 
 ### 3. Menjalankan Ulang Seluruh Pipeline Eksperimen & Pengujian
 ```bash
-# Audit Dataset (CP-02)
+# Audit Dataset
 python 02_DATASET/audit_dataset.py
 
-# Exploratory Data Analysis (CP-03)
+# Exploratory Data Analysis
 python 03_EDA/run_eda_analysis.py
 
-# Preprocessing & Chronological Split (CP-04)
+# Preprocessing & Chronological Split
 python 04_PREPROCESSING/run_preprocessing.py
 
-# Pelatihan 3 Model BPNN + Eksperimen 5 Fitur (CP-05)
+# Pelatihan 3 Model BPNN + Eksperimen 5 Fitur
 python 05_MODEL/train.py
 
-# Evaluasi Final Terpisah pada datatest & datatest2 (CP-06)
+# Evaluasi Final Terpisah pada datatest & datatest2
 python 05_MODEL/evaluate.py
 
-# Uji Otomatis Paritas & UI 5 Halaman Aplikasi (CP-07)
+# Uji Otomatis Paritas & UI 5 Halaman Aplikasi
 python 07_APPLICATION/test_application.py
 ```
 
